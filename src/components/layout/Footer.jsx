@@ -1,0 +1,97 @@
+import React from 'react';
+import { Link } from 'react-router-dom';
+
+export const Footer = () => {
+  const scrollToTop = () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  return (
+    <footer className="ftco-footer ftco-section bg-dark text-white py-5">
+      <div className="container">
+        <div className="row mb-5">
+          <div className="col-md">
+            <div className="ftco-footer-widget mb-4">
+              <h2 className="ftco-heading-2 text-warning font-weight-bold">Lakvena Collections</h2>
+              <p style={{ color: 'rgba(255,255,255,0.7)', fontSize: '14px', lineHeight: '1.8' }}>
+                Lakvena Collections is a premium fashion destination offering timeless sarees and carefully curated collections that blend traditional elegance with modern style. We are committed to quality, craftsmanship, and creating beautiful experiences for every celebration.
+              </p>
+              <ul className="ftco-footer-social list-unstyled float-md-left float-lft mt-4 d-flex">
+                <li className="mr-2">
+                  <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" className="d-flex justify-content-center align-items-center">
+                    <span className="icon-facebook"></span>
+                  </a>
+                </li>
+                <li className="mr-2">
+                  <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" className="d-flex justify-content-center align-items-center">
+                    <span className="icon-instagram"></span>
+                  </a>
+                </li>
+                <li className="mr-2">
+                  <a href="https://www.youtube.com/@Lakvena" target="_blank" rel="noopener noreferrer" className="d-flex justify-content-center align-items-center">
+                    <span className="icon-youtube"></span>
+                  </a>
+                </li>
+                <li className="mr-2">
+                  <a href="https://wa.me/917995691819" target="_blank" rel="noopener noreferrer" className="d-flex justify-content-center align-items-center">
+                    <span className="icon-phone"></span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div className="col-md">
+            <div className="ftco-footer-widget mb-4 ml-md-5">
+              <h2 className="ftco-heading-2 text-warning">Quick Links</h2>
+              <ul className="list-unstyled">
+                <li><Link to="/shop" className="py-2 d-block">All Sarees Collection</Link></li>
+                <li><Link to="/shop" className="py-2 d-block">Kanchipuram Silk Sarees</Link></li>
+                <li><Link to="/shop" className="py-2 d-block">1-Gram Gold Jewellery</Link></li>
+                <li><Link to="/about" className="py-2 d-block">Our Brand Story</Link></li>
+                <li><Link to="/contact" className="py-2 d-block">Store Locations</Link></li>
+              </ul>
+            </div>
+          </div>
+
+          <div className="col-md">
+            <div className="ftco-footer-widget mb-4">
+              <h2 className="ftco-heading-2 text-warning">Customer Care</h2>
+              <div className="block-23 mb-3">
+                <ul className="list-unstyled">
+                  <li className="mb-2">
+                    <span className="icon icon-map-marker text-warning mr-2"></span>
+                    <span className="text">Hyderabad & Visakhapatnam, India</span>
+                  </li>
+                  <li className="mb-2">
+                    <a href="tel:+917995691819">
+                      <span className="icon icon-phone text-warning mr-2"></span>
+                      <span className="text">+91 79956 91819</span>
+                    </a>
+                  </li>
+                  <li className="mb-2">
+                    <a href="https://wa.me/917995691819" target="_blank" rel="noopener noreferrer">
+                      <span className="icon icon-whatsapp text-success mr-2"></span>
+                      <span className="text">Live Video Shopping Booking</span>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div className="row pt-4 border-top border-secondary">
+          <div className="col-md-12 text-center">
+            <p style={{ color: 'rgba(255,255,255,0.6)', fontSize: '13px' }}>
+              Copyright &copy; {new Date().getFullYear()} Lakvena Collections. All rights reserved. | Elegance Woven with Tradition
+            </p>
+            <button onClick={scrollToTop} className="btn btn-sm btn-outline-warning rounded-pill mt-2">
+              <span className="icon-arrow-up mr-1"></span> Back to Top
+            </button>
+          </div>
+        </div>
+      </div>
+    </footer>
+  );
+};
