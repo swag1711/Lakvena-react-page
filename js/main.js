@@ -1,4 +1,4 @@
-﻿ AOS.init({
+ AOS.init({
  	duration: 800,
  	easing: 'slide'
  });
@@ -182,16 +182,22 @@
 
 			if( direction === 'down' && !$(this.element).hasClass('ftco-animated') ) {
 
-				var comma_separator_number_step = $.animateNumber.numberStepFactories.separator(',')
 				$('.number').each(function(){
 					var $this = $(this),
 						num = $this.data('number');
-						console.log(num);
 					$this.animateNumber(
 					  {
 					    number: num,
-					    numberStep: comma_separator_number_step
-					  }, 7000
+					    numberStep: function(now, tween) {
+					      var floored_number = Math.floor(now),
+					          target = $(tween.elem);
+					      if (num === 100) {
+					        target.text(floored_number + '%');
+					      } else {
+					        target.text(floored_number.toLocaleString('en-US') + '+');
+					      }
+					    }
+					  }, 2500
 					);
 				});
 				
