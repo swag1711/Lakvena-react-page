@@ -38,6 +38,7 @@
     <link rel="shortcut icon" href="favicon.ico">
 
     <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700,800" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Cormorant+Garamond:wght@600;700&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="css/open-iconic-bootstrap.min.css">
     <link rel="stylesheet" href="css/animate.css">
@@ -191,38 +192,19 @@
     </style>
 </head>
   <body class="goto-here">
-		<div class="py-1 bg-black">
-    	<div class="container">
-    		<div class="row no-gutters d-flex align-items-start align-items-center px-md-0">
-	    		<div class="col-lg-12 d-block">
-		    		<div class="row d-flex">
-		    			<div class="col-md pr-4 d-flex topper align-items-center">
-					    	<div class="icon mr-2 d-flex justify-content-center align-items-center"><span class="icon-phone2"></span></div>
-						    <span class="text">+91 85000 33085</span>
-					    </div>
-					    <div class="col-md pr-4 d-flex topper align-items-center">
-					    	<div class="icon mr-2 d-flex justify-content-center align-items-center"><span class="icon-paper-plane"></span></div>
-						    <span class="text">lakvenacollections@gmail.com</span>
-					    </div>
-					    <div class="col-md-5 pr-4 d-flex topper align-items-center text-lg-right">
-						    <span class="text">3-5 Business days delivery &amp; Free Returns</span>
-					    </div>
-				    </div>
-			    </div>
-		    </div>
-		  </div>
-    </div>
+
     <nav class="navbar navbar-expand-lg navbar-dark ftco_navbar bg-dark ftco-navbar-light" id="ftco-navbar">
 	    <div class="container">
 	      <a class="navbar-brand d-flex align-items-center" href="index.html">
-          <img src="images/Lakvena_logo_1-removebg-preview.png" alt="Lakvena Collections" style="height:60px; width:auto; margin-right:12px;">
-          <div>
-              <h5 class="mb-0" style="font-weight:800; color:#FFD700;">Lakvena</h5>
+          <img src="images/Lakvena_logo_1-removebg-preview.png" alt="Lakvena Collections" style="height:52px; width:auto; margin-right:12px; filter: drop-shadow(0 2px 8px rgba(212,175,55,0.45));">
+          <div class="d-flex flex-column justify-content-center">
+              <span class="brand-title-text">LAKVENA</span>
+              <small class="brand-subtitle-text">COLLECTIONS</small>
           </div>
         </a>
 
-        <!-- Central Amazon-Style Search Bar -->
-        <div class="nav-center-search mx-lg-3">
+        <!-- Central Amazon-Style Search Bar (Desktop View) -->
+        <div class="nav-center-search mx-lg-3 d-none d-lg-block">
             <div class="header-search-bar" id="inlineSearchTrigger">
                 <span class="icon-search search-icon"></span>
                 <input type="text" class="header-search-input" id="inlineSearchInput" placeholder="Search harams, jhumkas, gold chains, bridal sets..." autocomplete="off">
@@ -246,6 +228,15 @@
 	    </div>
 	  </nav>
     <!-- END nav -->
+
+    <!-- Mobile Always-Visible Search Bar Strip -->
+    <div class="d-lg-none py-2 px-3" style="background: rgba(15,6,6,0.98); border-bottom: 1px solid rgba(212,175,55,0.3);">
+      <div class="header-search-bar" id="mobileSearchTrigger">
+          <span class="icon-search search-icon"></span>
+          <input type="text" class="header-search-input" id="mobileSearchInput" placeholder="Search harams, jhumkas, gold chains, sarees..." autocomplete="off" style="font-size:13px; height:38px;">
+          <button class="header-search-btn" aria-label="Search" style="height:38px; background:#7A0016; color:#fff;"><span class="icon-search"></span></button>
+      </div>
+    </div>
 
     <!-- HERO SECTION START -->
 <section id="home-section" class="hero">
@@ -420,67 +411,67 @@
         <div class="row">
             <!-- Cat 1: 1-Gram Gold Harams -->
             <div class="col-6 col-md-4 col-lg-2 mb-4 ftco-animate">
-                <a href="shop.html" class="category-card text-center d-block p-3 bg-white rounded shadow-sm text-decoration-none h-100 border" style="transition: all 0.3s ease;">
-                    <div class="cat-img-box mb-3 rounded-circle mx-auto overflow-hidden" style="width: 85px; height: 85px; border: 2px solid #FFD700;">
-                        <img src="images/product-haram-emerald-green.jpg" alt="1-Gram Gold Harams" class="img-fluid w-100 h-100" style="object-fit: cover;">
+                <a href="shop.html" class="category-card text-center d-block p-3 bg-white rounded shadow-sm text-decoration-none h-100 border" style="transition: all 0.3s ease; border-color: rgba(212,175,55,0.4) !important;">
+                    <div class="cat-img-box mb-3 rounded-circle mx-auto overflow-hidden shadow-sm position-relative" style="width: 100px; height: 100px; border: 3px solid #FFD700; background: #FFFDF9;">
+                        <img src="images/cat-3d-haram.jpg" alt="1-Gram Gold Harams" class="img-fluid w-100 h-100" style="object-fit: cover; transform: scale(1.05);">
                     </div>
-                    <h6 class="font-weight-bold mb-1" style="color: #111; font-size: 14px;">Gold Harams</h6>
-                    <span class="badge badge-pill badge-warning text-dark font-weight-bold">5 Designs</span>
+                    <h6 class="font-weight-bold mb-1" style="color: #7A0016; font-size: 14px;">1-Gram Gold Harams</h6>
+                    <span class="badge badge-pill text-dark font-weight-bold" style="background: #F7EDD4; border: 1px solid #D4AF37;">5 Designs</span>
                 </a>
             </div>
 
             <!-- Cat 2: Antique Jhumkas -->
             <div class="col-6 col-md-4 col-lg-2 mb-4 ftco-animate">
-                <a href="shop.html" class="category-card text-center d-block p-3 bg-white rounded shadow-sm text-decoration-none h-100 border" style="transition: all 0.3s ease;">
-                    <div class="cat-img-box mb-3 rounded-circle mx-auto overflow-hidden" style="width: 85px; height: 85px; border: 2px solid #FFD700;">
-                        <img src="images/product-jhumka-peacock-multitier-spiral.jpg" alt="Antique Jhumkas" class="img-fluid w-100 h-100" style="object-fit: cover;">
+                <a href="shop.html" class="category-card text-center d-block p-3 bg-white rounded shadow-sm text-decoration-none h-100 border" style="transition: all 0.3s ease; border-color: rgba(212,175,55,0.4) !important;">
+                    <div class="cat-img-box mb-3 rounded-circle mx-auto overflow-hidden shadow-sm position-relative" style="width: 100px; height: 100px; border: 3px solid #FFD700; background: #FFFDF9;">
+                        <img src="images/cat-3d-jhumka.jpg" alt="Antique Jhumkas" class="img-fluid w-100 h-100" style="object-fit: cover; transform: scale(1.05);">
                     </div>
-                    <h6 class="font-weight-bold mb-1" style="color: #111; font-size: 14px;">Antique Jhumkas</h6>
-                    <span class="badge badge-pill badge-warning text-dark font-weight-bold">5 Designs</span>
+                    <h6 class="font-weight-bold mb-1" style="color: #7A0016; font-size: 14px;">Antique Jhumkas</h6>
+                    <span class="badge badge-pill text-dark font-weight-bold" style="background: #F7EDD4; border: 1px solid #D4AF37;">5 Designs</span>
                 </a>
             </div>
 
             <!-- Cat 3: Kundan Chokers -->
             <div class="col-6 col-md-4 col-lg-2 mb-4 ftco-animate">
-                <a href="shop.html" class="category-card text-center d-block p-3 bg-white rounded shadow-sm text-decoration-none h-100 border" style="transition: all 0.3s ease;">
-                    <div class="cat-img-box mb-3 rounded-circle mx-auto overflow-hidden" style="width: 85px; height: 85px; border: 2px solid #FFD700;">
-                        <img src="images/product-set-ruby-emerald-kemp-grand-choker.jpg" alt="Kundan Chokers" class="img-fluid w-100 h-100" style="object-fit: cover;">
+                <a href="shop.html" class="category-card text-center d-block p-3 bg-white rounded shadow-sm text-decoration-none h-100 border" style="transition: all 0.3s ease; border-color: rgba(212,175,55,0.4) !important;">
+                    <div class="cat-img-box mb-3 rounded-circle mx-auto overflow-hidden shadow-sm position-relative" style="width: 100px; height: 100px; border: 3px solid #FFD700; background: #FFFDF9;">
+                        <img src="images/cat-3d-choker.jpg" alt="Kundan Chokers" class="img-fluid w-100 h-100" style="object-fit: cover; transform: scale(1.05);">
                     </div>
-                    <h6 class="font-weight-bold mb-1" style="color: #111; font-size: 14px;">Chokers &amp; Sets</h6>
-                    <span class="badge badge-pill badge-warning text-dark font-weight-bold">8 Designs</span>
+                    <h6 class="font-weight-bold mb-1" style="color: #7A0016; font-size: 14px;">Kundan Chokers</h6>
+                    <span class="badge badge-pill text-dark font-weight-bold" style="background: #F7EDD4; border: 1px solid #D4AF37;">8 Designs</span>
                 </a>
             </div>
 
             <!-- Cat 4: Gold Chains -->
             <div class="col-6 col-md-4 col-lg-2 mb-4 ftco-animate">
-                <a href="shop.html" class="category-card text-center d-block p-3 bg-white rounded shadow-sm text-decoration-none h-100 border" style="transition: all 0.3s ease;">
-                    <div class="cat-img-box mb-3 rounded-circle mx-auto overflow-hidden" style="width: 85px; height: 85px; border: 2px solid #FFD700;">
-                        <img src="images/product-chain-divine-charms.jpg" alt="Gold Chains" class="img-fluid w-100 h-100" style="object-fit: cover;">
+                <a href="shop.html" class="category-card text-center d-block p-3 bg-white rounded shadow-sm text-decoration-none h-100 border" style="transition: all 0.3s ease; border-color: rgba(212,175,55,0.4) !important;">
+                    <div class="cat-img-box mb-3 rounded-circle mx-auto overflow-hidden shadow-sm position-relative" style="width: 100px; height: 100px; border: 3px solid #FFD700; background: #FFFDF9;">
+                        <img src="images/cat-3d-chain.jpg" alt="Gold Chains" class="img-fluid w-100 h-100" style="object-fit: cover; transform: scale(1.05);">
                     </div>
-                    <h6 class="font-weight-bold mb-1" style="color: #111; font-size: 14px;">Gold Chains</h6>
-                    <span class="badge badge-pill badge-warning text-dark font-weight-bold">3 Designs</span>
+                    <h6 class="font-weight-bold mb-1" style="color: #7A0016; font-size: 14px;">Gold Chains</h6>
+                    <span class="badge badge-pill text-dark font-weight-bold" style="background: #F7EDD4; border: 1px solid #D4AF37;">3 Designs</span>
                 </a>
             </div>
 
-            <!-- Cat 5: Bangles & Vanki -->
+            <!-- Cat 5: Bangles & Bracelets -->
             <div class="col-6 col-md-4 col-lg-2 mb-4 ftco-animate">
-                <a href="shop.html" class="category-card text-center d-block p-3 bg-white rounded shadow-sm text-decoration-none h-100 border" style="transition: all 0.3s ease;">
-                    <div class="cat-img-box mb-3 rounded-circle mx-auto overflow-hidden" style="width: 85px; height: 85px; border: 2px solid #FFD700;">
-                        <img src="images/product-bangles-temple-lakshmi-coin-pair.jpg" alt="Bangles &amp; Bracelets" class="img-fluid w-100 h-100" style="object-fit: cover;">
+                <a href="shop.html" class="category-card text-center d-block p-3 bg-white rounded shadow-sm text-decoration-none h-100 border" style="transition: all 0.3s ease; border-color: rgba(212,175,55,0.4) !important;">
+                    <div class="cat-img-box mb-3 rounded-circle mx-auto overflow-hidden shadow-sm position-relative" style="width: 100px; height: 100px; border: 3px solid #FFD700; background: #FFFDF9;">
+                        <img src="images/cat-3d-bangle.jpg" alt="Bangles &amp; Bracelets" class="img-fluid w-100 h-100" style="object-fit: cover; transform: scale(1.05);">
                     </div>
-                    <h6 class="font-weight-bold mb-1" style="color: #111; font-size: 14px;">Bangles &amp; Vanki</h6>
-                    <span class="badge badge-pill badge-warning text-dark font-weight-bold">4 Designs</span>
+                    <h6 class="font-weight-bold mb-1" style="color: #7A0016; font-size: 14px;">Bangles &amp; Bracelets</h6>
+                    <span class="badge badge-pill text-dark font-weight-bold" style="background: #F7EDD4; border: 1px solid #D4AF37;">4 Designs</span>
                 </a>
             </div>
 
             <!-- Cat 6: Temple Gold Collection -->
             <div class="col-6 col-md-4 col-lg-2 mb-4 ftco-animate">
-                <a href="shop.html" class="category-card text-center d-block p-3 bg-white rounded shadow-sm text-decoration-none h-100 border" style="transition: all 0.3s ease;">
-                    <div class="cat-img-box mb-3 rounded-circle mx-auto overflow-hidden" style="width: 85px; height: 85px; border: 2px solid #FFD700;">
-                        <img src="images/product-set-temple-lakshmi.jpg" alt="Temple Gold Collection" class="img-fluid w-100 h-100" style="object-fit: cover;">
+                <a href="shop.html" class="category-card text-center d-block p-3 bg-white rounded shadow-sm text-decoration-none h-100 border" style="transition: all 0.3s ease; border-color: rgba(212,175,55,0.4) !important;">
+                    <div class="cat-img-box mb-3 rounded-circle mx-auto overflow-hidden shadow-sm position-relative" style="width: 100px; height: 100px; border: 3px solid #FFD700; background: #FFFDF9;">
+                        <img src="images/cat-3d-temple.jpg" alt="Temple Gold Collection" class="img-fluid w-100 h-100" style="object-fit: cover; transform: scale(1.05);">
                     </div>
-                    <h6 class="font-weight-bold mb-1" style="color: #111; font-size: 14px;">Temple Gold</h6>
-                    <span class="badge badge-pill badge-warning text-dark font-weight-bold">4 Designs</span>
+                    <h6 class="font-weight-bold mb-1" style="color: #7A0016; font-size: 14px;">Temple Gold Collection</h6>
+                    <span class="badge badge-pill text-dark font-weight-bold" style="background: #F7EDD4; border: 1px solid #D4AF37;">4 Designs</span>
                 </a>
             </div>
         </div>
@@ -527,26 +518,26 @@
         </div>
 
         <div class="row justify-content-center">
-            <!-- Best Seller 1 (Product 14: Grand Bridal Choker) -->
+            <!-- Best Seller 1 (Product 27: Lakshmi Temple Ruby Jhumkas) -->
             <div class="col-6 col-sm-6 col-md-4 col-lg-3 ftco-animate mb-4">
                 <div class="product">
-                    <a href="product-single.html?id=14" class="img-prod">
-                        <img class="img-fluid" src="images/product-set-ruby-emerald-kemp-grand-choker.jpg" alt="Lakvena Royal Ruby Emerald Kundan Grand Bridal Choker Set">
-                        <span class="status" style="background: #8B0000; color: #fff;">Top Best Seller</span>
+                    <a href="product-single.html?id=27" class="img-prod">
+                        <img class="img-fluid" src="images/product-jhumka-lakshmi-pink-ruby.jpg" alt="Lakshmi Temple Ruby Bead Drop Jhumkas">
+                        <span class="status" style="background: #7A0016; color: #fff;">Top Best Seller</span>
                         <div class="overlay"></div>
                         <div class="product-card-actions">
-                            <a href="product-single.html?id=14" class="btn-card-action btn-card-details">
+                            <a href="product-single.html?id=27" class="btn-card-action btn-card-details">
                                 <span class="icon-eye mr-1"></span> View Details
                             </a>
-                            <a href="https://api.whatsapp.com/send?phone=918500033085&amp;text=Hello%20Lakvena!%20I%20am%20interested%20in%20the%20Royal%20Ruby%20Emerald%20Kundan%20Grand%20Bridal%20Choker%20Set." target="_blank" class="btn-card-action btn-card-whatsapp">
+                            <a href="https://api.whatsapp.com/send?phone=918500033085&amp;text=Hello%20Lakvena!%20I%20am%20interested%20in%20the%20Lakshmi%20Temple%20Ruby%20Bead%20Drop%20Jhumkas." target="_blank" class="btn-card-action btn-card-whatsapp">
                                 <span class="icon-phone mr-1"></span> Enquire on WhatsApp
                             </a>
                         </div>
                     </a>
                     <div class="text py-3 px-3 text-center">
-                        <h3><a href="product-single.html?id=14">Royal Ruby Emerald Kundan Grand Bridal Choker Set</a></h3>
+                        <h3><a href="product-single.html?id=27">Lakshmi Temple Ruby Bead Drop Jhumkas</a></h3>
                         <div class="pricing-row justify-content-center">
-                            <span class="price-badge font-weight-bold" style="color: #FFD700; font-size: 15px;">24ct Gold Finish</span>
+                            <span class="price-badge font-weight-bold" style="color: #7A0016; font-size: 14px;">24ct Gold Finish</span>
                             <div class="rating-stars ml-2">
                                 <span class="ion-ios-star"></span>
                                 <span class="ion-ios-star"></span>
@@ -559,26 +550,26 @@
                 </div>
             </div>
 
-            <!-- Best Seller 2 (Product 15: Crescent Moon Set) -->
+            <!-- Best Seller 2 (Product 28: Delicate Heart CZ & Ruby Necklace Set) -->
             <div class="col-6 col-sm-6 col-md-4 col-lg-3 ftco-animate mb-4">
                 <div class="product">
-                    <a href="product-single.html?id=15" class="img-prod">
-                        <img class="img-fluid" src="images/product-set-crescent-ruby-kemp-necklace.jpg" alt="Lakvena Crescent Moon Ruby Kemp Gold Necklace Set">
-                        <span class="status" style="background: #8B0000; color: #fff;">Top Best Seller</span>
+                    <a href="product-single.html?id=28" class="img-prod">
+                        <img class="img-fluid" src="images/product-set-heart-cz-ruby-emerald.png" alt="Delicate Heart CZ &amp; Ruby Necklace Set">
+                        <span class="status" style="background: #7A0016; color: #fff;">Top Best Seller</span>
                         <div class="overlay"></div>
                         <div class="product-card-actions">
-                            <a href="product-single.html?id=15" class="btn-card-action btn-card-details">
+                            <a href="product-single.html?id=28" class="btn-card-action btn-card-details">
                                 <span class="icon-eye mr-1"></span> View Details
                             </a>
-                            <a href="https://api.whatsapp.com/send?phone=918500033085&amp;text=Hello%20Lakvena!%20I%20am%20interested%20in%20the%20Crescent%20Moon%20Ruby%20Kemp%20Gold%20Necklace%20Set." target="_blank" class="btn-card-action btn-card-whatsapp">
+                            <a href="https://api.whatsapp.com/send?phone=918500033085&amp;text=Hello%20Lakvena!%20I%20am%20interested%20in%20the%20Delicate%20Heart%20CZ%20and%20Ruby%20Necklace%20Set." target="_blank" class="btn-card-action btn-card-whatsapp">
                                 <span class="icon-phone mr-1"></span> Enquire on WhatsApp
                             </a>
                         </div>
                     </a>
                     <div class="text py-3 px-3 text-center">
-                        <h3><a href="product-single.html?id=15">Crescent Moon Ruby Kemp Gold Necklace Set</a></h3>
+                        <h3><a href="product-single.html?id=28">Delicate Heart CZ &amp; Ruby Necklace Set</a></h3>
                         <div class="pricing-row justify-content-center">
-                            <span class="price-badge font-weight-bold" style="color: #FFD700; font-size: 15px;">24ct Gold Finish</span>
+                            <span class="price-badge font-weight-bold" style="color: #7A0016; font-size: 14px;">24ct Gold Finish</span>
                             <div class="rating-stars ml-2">
                                 <span class="ion-ios-star"></span>
                                 <span class="ion-ios-star"></span>
@@ -591,26 +582,26 @@
                 </div>
             </div>
 
-            <!-- Best Seller 3 (Product 16: Royal Gajah Hasli) -->
+            <!-- Best Seller 3 (Product 37: Royal Peacock CZ Ruby Chandbalis) -->
             <div class="col-6 col-sm-6 col-md-4 col-lg-3 ftco-animate mb-4">
                 <div class="product">
-                    <a href="product-single.html?id=16" class="img-prod">
-                        <img class="img-fluid" src="images/product-necklace-royal-gajah-elephant-hasli.jpg" alt="Lakvena Royal Gajah Elephant Hasli Collar Necklace with Jhumka">
-                        <span class="status" style="background: #8B0000; color: #fff;">Top Best Seller</span>
+                    <a href="product-single.html?id=37" class="img-prod">
+                        <img class="img-fluid" src="images/product-chandbali-peacock-cz-ruby-pearl-grand.jpg" alt="Royal Peacock CZ Ruby Crescent Chandbali Earrings">
+                        <span class="status" style="background: #7A0016; color: #fff;">Top Best Seller</span>
                         <div class="overlay"></div>
                         <div class="product-card-actions">
-                            <a href="product-single.html?id=16" class="btn-card-action btn-card-details">
+                            <a href="product-single.html?id=37" class="btn-card-action btn-card-details">
                                 <span class="icon-eye mr-1"></span> View Details
                             </a>
-                            <a href="https://api.whatsapp.com/send?phone=918500033085&amp;text=Hello%20Lakvena!%20I%20am%20interested%20in%20the%20Royal%20Gajah%20Elephant%20Hasli%20Collar%20Necklace%20with%20Jhumka." target="_blank" class="btn-card-action btn-card-whatsapp">
+                            <a href="https://api.whatsapp.com/send?phone=918500033085&amp;text=Hello%20Lakvena!%20I%20am%20interested%20in%20the%20Royal%20Peacock%20CZ%20Ruby%20Crescent%20Chandbali%20Earrings." target="_blank" class="btn-card-action btn-card-whatsapp">
                                 <span class="icon-phone mr-1"></span> Enquire on WhatsApp
                             </a>
                         </div>
                     </a>
                     <div class="text py-3 px-3 text-center">
-                        <h3><a href="product-single.html?id=16">Royal Gajah Elephant Hasli Collar Necklace with Jhumka</a></h3>
+                        <h3><a href="product-single.html?id=37">Royal Peacock CZ Ruby Crescent Chandbalis</a></h3>
                         <div class="pricing-row justify-content-center">
-                            <span class="price-badge font-weight-bold" style="color: #FFD700; font-size: 15px;">24ct Gold Finish</span>
+                            <span class="price-badge font-weight-bold" style="color: #7A0016; font-size: 14px;">24ct Gold Finish</span>
                             <div class="rating-stars ml-2">
                                 <span class="ion-ios-star"></span>
                                 <span class="ion-ios-star"></span>
@@ -626,23 +617,23 @@
             <!-- Best Seller 4 (Product 11: Ruby Lakshmi Pendant) -->
             <div class="col-6 col-sm-6 col-md-4 col-lg-3 ftco-animate mb-4">
                 <div class="product">
-                    <a href="product-single.html?id=11" class="img-prod">
-                        <img class="img-fluid" src="images/product-necklace-ruby-lakshmi-pendant.jpg" alt="Lakvena Multi-Strand Ruby Beaded Lakshmi Pendant Necklace">
-                        <span class="status" style="background: #8B0000; color: #fff;">Best Seller</span>
+                    <a href="product-single.html?id=33" class="img-prod">
+                        <img class="img-fluid" src="images/product-set-temple-coin-lakshmi-haram.jpg" alt="Grand Temple Coin Lakshmi Haram Necklace Set">
+                        <span class="status" style="background: #7A0016; color: #fff;">Top Best Seller</span>
                         <div class="overlay"></div>
                         <div class="product-card-actions">
-                            <a href="product-single.html?id=11" class="btn-card-action btn-card-details">
+                            <a href="product-single.html?id=33" class="btn-card-action btn-card-details">
                                 <span class="icon-eye mr-1"></span> View Details
                             </a>
-                            <a href="https://api.whatsapp.com/send?phone=918500033085&amp;text=Hello%20Lakvena!%20I%20am%20interested%20in%20the%20Multi-Strand%20Ruby%20Beaded%20Lakshmi%20Pendant%20Necklace." target="_blank" class="btn-card-action btn-card-whatsapp">
+                            <a href="https://api.whatsapp.com/send?phone=918500033085&amp;text=Hello%20Lakvena!%20I%20am%20interested%20in%20the%20Grand%20Temple%20Coin%20Lakshmi%20Haram%20Necklace%20Set." target="_blank" class="btn-card-action btn-card-whatsapp">
                                 <span class="icon-phone mr-1"></span> Enquire on WhatsApp
                             </a>
                         </div>
                     </a>
                     <div class="text py-3 px-3 text-center">
-                        <h3><a href="product-single.html?id=11">Multi-Strand Ruby Beaded Lakshmi Pendant Necklace</a></h3>
+                        <h3><a href="product-single.html?id=33">Grand Temple Coin Lakshmi Haram Set</a></h3>
                         <div class="pricing-row justify-content-center">
-                            <span class="price-badge font-weight-bold" style="color: #FFD700; font-size: 15px;">24ct Gold Finish</span>
+                            <span class="price-badge font-weight-bold" style="color: #7A0016; font-size: 14px;">24ct Gold Finish</span>
                             <div class="rating-stars ml-2">
                                 <span class="ion-ios-star"></span>
                                 <span class="ion-ios-star"></span>
@@ -653,6 +644,135 @@
                         </div>
                     </div>
                 </div>
+            </div>
+
+            <!-- Best Seller 5 (Product 14: Royal Ruby Emerald Kundan Grand Bridal Choker Set) -->
+            <div class="col-6 col-sm-6 col-md-4 col-lg-3 ftco-animate mb-4">
+                <div class="product">
+                    <a href="product-single.html?id=14" class="img-prod">
+                        <img class="img-fluid" src="images/product-set-ruby-emerald-kemp-grand-choker.jpg" alt="Royal Ruby Emerald Kundan Grand Bridal Choker Set">
+                        <span class="status" style="background: #7A0016; color: #fff;">Top Best Seller</span>
+                        <div class="overlay"></div>
+                        <div class="product-card-actions">
+                            <a href="product-single.html?id=14" class="btn-card-action btn-card-details">
+                                <span class="icon-eye mr-1"></span> View Details
+                            </a>
+                            <a href="https://api.whatsapp.com/send?phone=918500033085&amp;text=Hello%20Lakvena!%20I%20am%20interested%20in%20the%20Royal%20Ruby%20Emerald%20Kundan%20Grand%20Bridal%20Choker%20Set." target="_blank" class="btn-card-action btn-card-whatsapp">
+                                <span class="icon-phone mr-1"></span> Enquire on WhatsApp
+                            </a>
+                        </div>
+                    </a>
+                    <div class="text py-3 px-3 text-center">
+                        <h3><a href="product-single.html?id=14">Royal Ruby Emerald Kundan Grand Bridal Choker Set</a></h3>
+                        <div class="pricing-row justify-content-center">
+                            <span class="price-badge font-weight-bold" style="color: #7A0016; font-size: 14px;">24ct Gold Finish</span>
+                            <div class="rating-stars ml-2">
+                                <span class="ion-ios-star"></span>
+                                <span class="ion-ios-star"></span>
+                                <span class="ion-ios-star"></span>
+                                <span class="ion-ios-star"></span>
+                                <span class="ion-ios-star"></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Best Seller 6 (Product 30: Multi-Tiered Emerald & Kemp Spiral Peacock Jhumka) -->
+            <div class="col-6 col-sm-6 col-md-4 col-lg-3 ftco-animate mb-4">
+                <div class="product">
+                    <a href="product-single.html?id=30" class="img-prod">
+                        <img class="img-fluid" src="images/product-jhumka-peacock-multitier-spiral.jpg" alt="Multi-Tiered Emerald &amp; Kemp Spiral Peacock Jhumka">
+                        <span class="status" style="background: #7A0016; color: #fff;">Top Best Seller</span>
+                        <div class="overlay"></div>
+                        <div class="product-card-actions">
+                            <a href="product-single.html?id=30" class="btn-card-action btn-card-details">
+                                <span class="icon-eye mr-1"></span> View Details
+                            </a>
+                            <a href="https://api.whatsapp.com/send?phone=918500033085&amp;text=Hello%20Lakvena!%20I%20am%20interested%20in%20the%20Multi-Tiered%20Emerald%20and%20Kemp%20Spiral%20Peacock%20Jhumka." target="_blank" class="btn-card-action btn-card-whatsapp">
+                                <span class="icon-phone mr-1"></span> Enquire on WhatsApp
+                            </a>
+                        </div>
+                    </a>
+                    <div class="text py-3 px-3 text-center">
+                        <h3><a href="product-single.html?id=30">Multi-Tiered Emerald Peacock Jhumka</a></h3>
+                        <div class="pricing-row justify-content-center">
+                            <span class="price-badge font-weight-bold" style="color: #7A0016; font-size: 14px;">24ct Gold Finish</span>
+                            <div class="rating-stars ml-2">
+                                <span class="ion-ios-star"></span>
+                                <span class="ion-ios-star"></span>
+                                <span class="ion-ios-star"></span>
+                                <span class="ion-ios-star"></span>
+                                <span class="ion-ios-star"></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Best Seller 7 (Product 39: Peacock CZ Ruby Kemp Gold Haram Set) -->
+            <div class="col-6 col-sm-6 col-md-4 col-lg-3 ftco-animate mb-4">
+                <div class="product">
+                    <a href="product-single.html?id=39" class="img-prod">
+                        <img class="img-fluid" src="images/product-haram-emerald-green.jpg" alt="Peacock CZ Ruby Kemp Gold Haram Set">
+                        <span class="status" style="background: #7A0016; color: #fff;">Top Best Seller</span>
+                        <div class="overlay"></div>
+                        <div class="product-card-actions">
+                            <a href="product-single.html?id=39" class="btn-card-action btn-card-details">
+                                <span class="icon-eye mr-1"></span> View Details
+                            </a>
+                            <a href="https://api.whatsapp.com/send?phone=918500033085&amp;text=Hello%20Lakvena!%20I%20am%20interested%20in%20the%20Peacock%20CZ%20Ruby%20Kemp%20Gold%20Haram%20Set." target="_blank" class="btn-card-action btn-card-whatsapp">
+                                <span class="icon-phone mr-1"></span> Enquire on WhatsApp
+                            </a>
+                        </div>
+                    </a>
+                    <div class="text py-3 px-3 text-center">
+                        <h3><a href="product-single.html?id=39">Peacock CZ Ruby Kemp Gold Haram Set</a></h3>
+                        <div class="pricing-row justify-content-center">
+                            <span class="price-badge font-weight-bold" style="color: #7A0016; font-size: 14px;">24ct Gold Finish</span>
+                            <div class="rating-stars ml-2">
+                                <span class="ion-ios-star"></span>
+                                <span class="ion-ios-star"></span>
+                                <span class="ion-ios-star"></span>
+                                <span class="ion-ios-star"></span>
+                                <span class="ion-ios-star"></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Best Seller 8 (Product 32: Royal Amethyst CZ Medallion Pendant & Jhumka Set) -->
+            <div class="col-6 col-sm-6 col-md-4 col-lg-3 ftco-animate mb-4">
+                <div class="product">
+                    <a href="product-single.html?id=32" class="img-prod">
+                        <img class="img-fluid" src="images/product-set-bird-peacock-necklace.jpg" alt="Royal Amethyst CZ Medallion Pendant &amp; Jhumka Set">
+                        <span class="status" style="background: #7A0016; color: #fff;">Top Best Seller</span>
+                        <div class="overlay"></div>
+                        <div class="product-card-actions">
+                            <a href="product-single.html?id=32" class="btn-card-action btn-card-details">
+                                <span class="icon-eye mr-1"></span> View Details
+                            </a>
+                            <a href="https://api.whatsapp.com/send?phone=918500033085&amp;text=Hello%20Lakvena!%20I%20am%20interested%20in%20the%20Royal%20Amethyst%20CZ%20Medallion%20Pendant%20and%20Jhumka%20Set." target="_blank" class="btn-card-action btn-card-whatsapp">
+                                <span class="icon-phone mr-1"></span> Enquire on WhatsApp
+                            </a>
+                        </div>
+                    </a>
+                    <div class="text py-3 px-3 text-center">
+                        <h3><a href="product-single.html?id=32">Royal Amethyst CZ Medallion Set</a></h3>
+                        <div class="pricing-row justify-content-center">
+                            <span class="price-badge font-weight-bold" style="color: #7A0016; font-size: 14px;">24ct Gold Finish</span>
+                            <div class="rating-stars ml-2">
+                                <span class="ion-ios-star"></span>
+                                <span class="ion-ios-star"></span>
+                                <span class="ion-ios-star"></span>
+                                <span class="ion-ios-star"></span>
+                                <span class="ion-ios-star"></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
         <div class="row mt-4 justify-content-center">
             <div class="col-md-6 text-center">
@@ -695,7 +815,7 @@
                     <div class="text py-3 px-3 text-center">
                         <h3><a href="product-single.html?id=16">Royal Gajah Elephant Hasli Collar Necklace with Jhumka</a></h3>
                         <div class="pricing-row justify-content-center">
-                            <span class="price-badge font-weight-bold" style="color: #FFD700; font-size: 15px;">24ct Gold Finish</span>
+                            <span class="price-badge font-weight-bold" style="color: #7A0016; font-size: 14px;">24ct Gold Finish</span>
                             <div class="rating-stars ml-2">
                                 <span class="ion-ios-star"></span>
                                 <span class="ion-ios-star"></span>
@@ -727,7 +847,7 @@
                     <div class="text py-3 px-3 text-center">
                         <h3><a href="product-single.html?id=13">Bird Motif Gold Necklace Set with Earrings</a></h3>
                         <div class="pricing-row justify-content-center">
-                            <span class="price-badge font-weight-bold" style="color: #FFD700; font-size: 15px;">24ct Gold Finish</span>
+                            <span class="price-badge font-weight-bold" style="color: #7A0016; font-size: 14px;">24ct Gold Finish</span>
                             <div class="rating-stars ml-2">
                                 <span class="ion-ios-star"></span>
                                 <span class="ion-ios-star"></span>
@@ -759,7 +879,7 @@
                     <div class="text py-3 px-3 text-center">
                         <h3><a href="product-single.html?id=10">Antique Temple Goddess Lakshmi Haram Set</a></h3>
                         <div class="pricing-row justify-content-center">
-                            <span class="price-badge font-weight-bold" style="color: #FFD700; font-size: 15px;">24ct Gold Finish</span>
+                            <span class="price-badge font-weight-bold" style="color: #7A0016; font-size: 14px;">24ct Gold Finish</span>
                             <div class="rating-stars ml-2">
                                 <span class="ion-ios-star"></span>
                                 <span class="ion-ios-star"></span>
@@ -791,7 +911,135 @@
                     <div class="text py-3 px-3 text-center">
                         <h3><a href="product-single.html?id=9">Grand Ruby &amp; Kundan Bridal Necklace Set</a></h3>
                         <div class="pricing-row justify-content-center">
-                            <span class="price-badge font-weight-bold" style="color: #FFD700; font-size: 15px;">24ct Gold Finish</span>
+                            <span class="price-badge font-weight-bold" style="color: #7A0016; font-size: 14px;">24ct Gold Finish</span>
+                            <div class="rating-stars ml-2">
+                                <span class="ion-ios-star"></span>
+                                <span class="ion-ios-star"></span>
+                                <span class="ion-ios-star"></span>
+                                <span class="ion-ios-star"></span>
+                                <span class="ion-ios-star"></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Featured 5 (Product 11: Multi-Strand Ruby Beaded Lakshmi Pendant Necklace) -->
+            <div class="col-6 col-sm-6 col-md-4 col-lg-3 ftco-animate mb-4">
+                <div class="product">
+                    <a href="product-single.html?id=11" class="img-prod">
+                        <img class="img-fluid" src="images/product-necklace-ruby-lakshmi-pendant.jpg" alt="Multi-Strand Ruby Beaded Lakshmi Pendant Necklace">
+                        <span class="status" style="background: #7A0016; color: #fff;">Featured</span>
+                        <div class="overlay"></div>
+                        <div class="product-card-actions">
+                            <a href="product-single.html?id=11" class="btn-card-action btn-card-details">
+                                <span class="icon-eye mr-1"></span> View Details
+                            </a>
+                            <a href="https://api.whatsapp.com/send?phone=918500033085&amp;text=Hello%20Lakvena!%20I%20am%20interested%20in%20the%20Multi-Strand%20Ruby%20Beaded%20Lakshmi%20Pendant%20Necklace." target="_blank" class="btn-card-action btn-card-whatsapp">
+                                <span class="icon-phone mr-1"></span> Enquire on WhatsApp
+                            </a>
+                        </div>
+                    </a>
+                    <div class="text py-3 px-3 text-center">
+                        <h3><a href="product-single.html?id=11">Multi-Strand Ruby Beaded Lakshmi Pendant</a></h3>
+                        <div class="pricing-row justify-content-center">
+                            <span class="price-badge font-weight-bold" style="color: #7A0016; font-size: 14px;">24ct Gold Finish</span>
+                            <div class="rating-stars ml-2">
+                                <span class="ion-ios-star"></span>
+                                <span class="ion-ios-star"></span>
+                                <span class="ion-ios-star"></span>
+                                <span class="ion-ios-star"></span>
+                                <span class="ion-ios-star"></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Featured 6 (Product 29: Vintage Lakshmi Temple Ruby Bead Jhumkas) -->
+            <div class="col-6 col-sm-6 col-md-4 col-lg-3 ftco-animate mb-4">
+                <div class="product">
+                    <a href="product-single.html?id=29" class="img-prod">
+                        <img class="img-fluid" src="images/product-jhumka-peacock-spiral-black.jpg" alt="Vintage Lakshmi Temple Ruby Bead Jhumkas">
+                        <span class="status" style="background: #7A0016; color: #fff;">Featured</span>
+                        <div class="overlay"></div>
+                        <div class="product-card-actions">
+                            <a href="product-single.html?id=29" class="btn-card-action btn-card-details">
+                                <span class="icon-eye mr-1"></span> View Details
+                            </a>
+                            <a href="https://api.whatsapp.com/send?phone=918500033085&amp;text=Hello%20Lakvena!%20I%20am%20interested%20in%20the%20Vintage%20Lakshmi%20Temple%20Ruby%20Bead%20Jhumkas." target="_blank" class="btn-card-action btn-card-whatsapp">
+                                <span class="icon-phone mr-1"></span> Enquire on WhatsApp
+                            </a>
+                        </div>
+                    </a>
+                    <div class="text py-3 px-3 text-center">
+                        <h3><a href="product-single.html?id=29">Vintage Lakshmi Temple Ruby Jhumkas</a></h3>
+                        <div class="pricing-row justify-content-center">
+                            <span class="price-badge font-weight-bold" style="color: #7A0016; font-size: 14px;">24ct Gold Finish</span>
+                            <div class="rating-stars ml-2">
+                                <span class="ion-ios-star"></span>
+                                <span class="ion-ios-star"></span>
+                                <span class="ion-ios-star"></span>
+                                <span class="ion-ios-star"></span>
+                                <span class="ion-ios-star"></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Featured 7 (Product 38: Royal Peacock Feather CZ Ruby Pearl Chandbali) -->
+            <div class="col-6 col-sm-6 col-md-4 col-lg-3 ftco-animate mb-4">
+                <div class="product">
+                    <a href="product-single.html?id=38" class="img-prod">
+                        <img class="img-fluid" src="images/product-chandbali-peacock-cz-ruby-pearl-grand.jpg" alt="Royal Peacock Feather CZ Ruby Pearl Chandbali">
+                        <span class="status" style="background: #7A0016; color: #fff;">Featured</span>
+                        <div class="overlay"></div>
+                        <div class="product-card-actions">
+                            <a href="product-single.html?id=38" class="btn-card-action btn-card-details">
+                                <span class="icon-eye mr-1"></span> View Details
+                            </a>
+                            <a href="https://api.whatsapp.com/send?phone=918500033085&amp;text=Hello%20Lakvena!%20I%20am%20interested%20in%20the%20Royal%20Peacock%20Feather%20CZ%20Ruby%20Pearl%20Chandbali." target="_blank" class="btn-card-action btn-card-whatsapp">
+                                <span class="icon-phone mr-1"></span> Enquire on WhatsApp
+                            </a>
+                        </div>
+                    </a>
+                    <div class="text py-3 px-3 text-center">
+                        <h3><a href="product-single.html?id=38">Royal Peacock Feather Pearl Chandbali</a></h3>
+                        <div class="pricing-row justify-content-center">
+                            <span class="price-badge font-weight-bold" style="color: #7A0016; font-size: 14px;">24ct Gold Finish</span>
+                            <div class="rating-stars ml-2">
+                                <span class="ion-ios-star"></span>
+                                <span class="ion-ios-star"></span>
+                                <span class="ion-ios-star"></span>
+                                <span class="ion-ios-star"></span>
+                                <span class="ion-ios-star"></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Featured 8 (Product 34: Divine Charms Gold Chain) -->
+            <div class="col-6 col-sm-6 col-md-4 col-lg-3 ftco-animate mb-4">
+                <div class="product">
+                    <a href="product-single.html?id=34" class="img-prod">
+                        <img class="img-fluid" src="images/product-chain-divine-charms.jpg" alt="Divine Charms Gold Chain">
+                        <span class="status" style="background: #7A0016; color: #fff;">Featured</span>
+                        <div class="overlay"></div>
+                        <div class="product-card-actions">
+                            <a href="product-single.html?id=34" class="btn-card-action btn-card-details">
+                                <span class="icon-eye mr-1"></span> View Details
+                            </a>
+                            <a href="https://api.whatsapp.com/send?phone=918500033085&amp;text=Hello%20Lakvena!%20I%20am%20interested%20in%20the%20Divine%20Charms%20Gold%20Chain." target="_blank" class="btn-card-action btn-card-whatsapp">
+                                <span class="icon-phone mr-1"></span> Enquire on WhatsApp
+                            </a>
+                        </div>
+                    </a>
+                    <div class="text py-3 px-3 text-center">
+                        <h3><a href="product-single.html?id=34">Divine Charms Gold Chain</a></h3>
+                        <div class="pricing-row justify-content-center">
+                            <span class="price-badge font-weight-bold" style="color: #7A0016; font-size: 14px;">24ct Gold Finish</span>
                             <div class="rating-stars ml-2">
                                 <span class="ion-ios-star"></span>
                                 <span class="ion-ios-star"></span>
@@ -831,8 +1079,8 @@
             <div class="col-md-7 py-4 wrap-about pl-md-5 ftco-animate">
                 <div class="heading-section-bold mb-3">
                     <div class="ml-md-0">
-                        <span class="shop-sub-tagline mb-2">1 Gram Gold Jewellery</span>
-                        <h2 class="mb-3" style="color: #0B6623; font-weight: 800;">Welcome to Lakvena Collections</h2>
+                        <span class="badge badge-pill font-weight-bold px-3 py-2 mb-2 d-inline-block" style="background-color: #F7EDD4; color: #7A0016; font-size: 12px; letter-spacing: 1px;">1 Gram Gold Jewellery</span>
+                        <h2 class="mb-3 font-weight-bold" style="color: #7A0016; font-size: 30px; font-family: serif;">Welcome to Lakvena Collections</h2>
                     </div>
                 </div>
 
@@ -846,36 +1094,36 @@
 
                     <div class="row ftco-services mt-4">
                         <div class="col-lg-4 text-center d-flex align-self-stretch ftco-animate mb-3 mb-lg-0">
-                            <div class="media block-6 services p-3" style="background: #ffffff; border-radius: 14px; box-shadow: 0 6px 20px rgba(0,0,0,0.05); border: 1px solid rgba(11,102,35,0.1); width: 100%;">
-                                <div class="icon d-flex justify-content-center align-items-center mb-3" style="color: #0B6623;">
+                            <div class="media block-6 services p-3" style="background: #ffffff; border-radius: 14px; box-shadow: 0 6px 20px rgba(0,0,0,0.05); border: 1px solid rgba(212,175,55,0.3); width: 100%;">
+                                <div class="icon d-flex justify-content-center align-items-center mb-3" style="color: #7A0016;">
                                     <span class="flaticon-002-recommended"></span>
                                 </div>
                                 <div class="media-body">
-                                    <h3 class="heading" style="font-size: 14.5px; font-weight: 700; color: #0B6623;">Trusted Quality</h3>
+                                    <h3 class="heading" style="font-size: 14.5px; font-weight: 700; color: #7A0016;">Trusted Quality</h3>
                                     <p style="font-size: 12px; color: #666; margin-bottom: 0;">Carefully selected jewellerys &amp; 1-gram gold jewellery with authentic finishing.</p>
                                 </div>
                             </div>
                         </div>
 
                         <div class="col-lg-4 text-center d-flex align-self-stretch ftco-animate mb-3 mb-lg-0">
-                            <div class="media block-6 services p-3" style="background: #ffffff; border-radius: 14px; box-shadow: 0 6px 20px rgba(0,0,0,0.05); border: 1px solid rgba(11,102,35,0.1); width: 100%;">
-                                <div class="icon d-flex justify-content-center align-items-center mb-3" style="color: #0B6623;">
+                            <div class="media block-6 services p-3" style="background: #ffffff; border-radius: 14px; box-shadow: 0 6px 20px rgba(0,0,0,0.05); border: 1px solid rgba(212,175,55,0.3); width: 100%;">
+                                <div class="icon d-flex justify-content-center align-items-center mb-3" style="color: #7A0016;">
                                     <span class="flaticon-001-box"></span>
                                 </div>
                                 <div class="media-body">
-                                    <h3 class="heading" style="font-size: 14.5px; font-weight: 700; color: #0B6623;">Premium Packaging</h3>
+                                    <h3 class="heading" style="font-size: 14.5px; font-weight: 700; color: #7A0016;">Premium Packaging</h3>
                                     <p style="font-size: 12px; color: #666; margin-bottom: 0;">Luxury gift packaging that makes every delivery feel special.</p>
                                 </div>
                             </div>
                         </div>
 
                         <div class="col-lg-4 text-center d-flex align-self-stretch ftco-animate mb-3 mb-lg-0">
-                            <div class="media block-6 services p-3" style="background: #ffffff; border-radius: 14px; box-shadow: 0 6px 20px rgba(0,0,0,0.05); border: 1px solid rgba(11,102,35,0.1); width: 100%;">
-                                <div class="icon d-flex justify-content-center align-items-center mb-3" style="color: #0B6623;">
+                            <div class="media block-6 services p-3" style="background: #ffffff; border-radius: 14px; box-shadow: 0 6px 20px rgba(0,0,0,0.05); border: 1px solid rgba(212,175,55,0.3); width: 100%;">
+                                <div class="icon d-flex justify-content-center align-items-center mb-3" style="color: #7A0016;">
                                     <span class="flaticon-003-medal"></span>
                                 </div>
                                 <div class="media-body">
-                                    <h3 class="heading" style="font-size: 14.5px; font-weight: 700; color: #0B6623;">Customer Happiness</h3>
+                                    <h3 class="heading" style="font-size: 14.5px; font-weight: 700; color: #7A0016;">Customer Happiness</h3>
                                     <p style="font-size: 12px; color: #666; margin-bottom: 0;">Affordable pricing, dedicated support, and 100% satisfaction guaranteed.</p>
                                 </div>
                             </div>
@@ -883,10 +1131,9 @@
                     </div>
 
                     <div class="mt-4 welcome-action-btns">
-                        <a href="about.html" class="btn btn-black font-weight-bold btn-welcome-action">Read Our Story <i class="icon-arrow-right ml-1"></i></a>
-                        <a href="shop.html" class="btn btn-primary font-weight-bold btn-welcome-action">Explore Shop <i class="icon-shopping_cart ml-1"></i></a>
+                        <a href="shop.html" class="btn px-4 py-2 rounded-pill font-weight-bold text-white" style="background-color: #7A0016; border-color: #7A0016;">Explore Shop <i class="icon-shopping_cart ml-1"></i></a>
+                        <a href="about.html" class="btn btn-outline-dark px-4 py-2 rounded-pill font-weight-bold" style="border-color: #d4af37; color: #7A0016;">Read Our Story <i class="icon-arrow-right ml-1"></i></a>
                     </div>
-
                 </div>
             </div>
         </div>

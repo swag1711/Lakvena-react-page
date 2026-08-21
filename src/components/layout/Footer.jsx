@@ -9,6 +9,37 @@ export const Footer = () => {
   return (
     <footer className="ftco-footer ftco-section bg-dark text-white py-5">
       <div className="container">
+        {/* Trust & Delivery Feature Bar */}
+        <div className="row pb-4 mb-4 border-bottom border-secondary text-center">
+          <div className="col-md-4 mb-3 mb-md-0">
+            <div className="d-flex align-items-center justify-content-center" style={{ gap: '12px' }}>
+              <span className="icon-truck text-warning" style={{ fontSize: '28px' }}></span>
+              <div className="text-left">
+                <h6 className="mb-0 font-weight-bold text-white" style={{ fontSize: '14px' }}>Express Delivery</h6>
+                <small className="text-muted">3-5 Business days delivery &amp; Free Returns</small>
+              </div>
+            </div>
+          </div>
+          <div className="col-md-4 mb-3 mb-md-0">
+            <div className="d-flex align-items-center justify-content-center" style={{ gap: '12px' }}>
+              <span className="icon-phone text-warning" style={{ fontSize: '28px' }}></span>
+              <div className="text-left">
+                <h6 className="mb-0 font-weight-bold text-white" style={{ fontSize: '14px' }}>Call &amp; WhatsApp Support</h6>
+                <small className="text-muted">+91 85000 33085</small>
+              </div>
+            </div>
+          </div>
+          <div className="col-md-4">
+            <div className="d-flex align-items-center justify-content-center" style={{ gap: '12px' }}>
+              <span className="icon-envelope text-warning" style={{ fontSize: '28px' }}></span>
+              <div className="text-left">
+                <h6 className="mb-0 font-weight-bold text-white" style={{ fontSize: '14px' }}>Official Email</h6>
+                <small className="text-muted">lakvenacollections@gmail.com</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
         <div className="row mb-5">
           <div className="col-md">
             <div className="ftco-footer-widget mb-4">
@@ -33,7 +64,7 @@ export const Footer = () => {
                   </a>
                 </li>
                 <li className="mr-2">
-                  <a href="https://wa.me/917995691819" target="_blank" rel="noopener noreferrer" className="d-flex justify-content-center align-items-center">
+                  <a href="https://wa.me/918500033085" target="_blank" rel="noopener noreferrer" className="d-flex justify-content-center align-items-center">
                     <span className="icon-phone"></span>
                   </a>
                 </li>
@@ -61,16 +92,22 @@ export const Footer = () => {
                 <ul className="list-unstyled">
                   <li className="mb-2">
                     <span className="icon icon-map-marker text-warning mr-2"></span>
-                    <span className="text">Hyderabad & Visakhapatnam, India</span>
+                    <span className="text">Hyderabad &amp; Visakhapatnam, India</span>
                   </li>
                   <li className="mb-2">
-                    <a href="tel:+917995691819">
+                    <a href="tel:+918500033085">
                       <span className="icon icon-phone text-warning mr-2"></span>
-                      <span className="text">+91 79956 91819</span>
+                      <span className="text">+91 85000 33085</span>
                     </a>
                   </li>
                   <li className="mb-2">
-                    <a href="https://wa.me/917995691819" target="_blank" rel="noopener noreferrer">
+                    <a href="mailto:lakvenacollections@gmail.com">
+                      <span className="icon icon-envelope text-warning mr-2"></span>
+                      <span className="text">lakvenacollections@gmail.com</span>
+                    </a>
+                  </li>
+                  <li className="mb-2">
+                    <a href="https://wa.me/918500033085" target="_blank" rel="noopener noreferrer">
                       <span className="icon icon-whatsapp text-success mr-2"></span>
                       <span className="text">Live Video Shopping Booking</span>
                     </a>

@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { productsData } from '../data/products';
 import { useCart } from '../context/CartContext';
@@ -9,10 +9,17 @@ export const ProductSinglePage = () => {
   const { addToCart } = useCart();
   
   const product = productsData.find(p => p.id === parseInt(id)) || productsData[0];
-  const [selectedImg, setSelectedImg] = useState(product.gallery ? product.gallery[0] : product.image);
+  const [selectedImg, setSelectedImg] = useState(null);
   const [quantity, setQuantity] = useState(1);
   const [isAdded, setIsAdded] = useState(false);
 
+  useEffect(() => {
+    if (product) {
+      setSelectedImg(product.gallery ? product.gallery[0] : product.image);
+    }
+  }, [id, product]);
+
+  const activeImage = selectedImg || (product ? (product.gallery ? product.gallery[0] : product.image) : '');
   const galleryList = product.gallery || [product.image];
   const relatedProducts = productsData.filter(p => p.id !== product.id).slice(0, 4);
 
@@ -32,7 +39,7 @@ export const ProductSinglePage = () => {
           {/* Left Column: Amazon Multi-Image Gallery */}
           <div className="col-md-6 mb-4 mb-md-0">
             <div className="main-image-preview mb-3 text-center p-2 rounded" style={{ background: '#fdfbf7', border: '1px solid rgba(0,0,0,0.08)' }}>
-              <img src={selectedImg} alt={product.name} className="img-fluid rounded" style={{ maxHeight: '420px', objectFit: 'contain', width: '100%' }} />
+              <img src={activeImage} alt={product.name} className="img-fluid rounded" style={{ maxHeight: '420px', objectFit: 'contain', width: '100%' }} />
             </div>
 
             {/* Gallery Thumbnail Strip */}
@@ -41,8 +48,8 @@ export const ProductSinglePage = () => {
                 <div
                   key={idx}
                   onClick={() => setSelectedImg(img)}
-                  className={`thumbnail-box cursor-pointer p-1 rounded ${selectedImg === img ? 'border-primary shadow-sm' : ''}`}
-                  style={{ width: '70px', height: '70px', border: selectedImg === img ? '2px solid #7A0016' : '1px solid #ddd', cursor: 'pointer', background: '#fdfbf7' }}
+                  className={`thumbnail-box cursor-pointer p-1 rounded ${activeImage === img ? 'border-primary shadow-sm' : ''}`}
+                  style={{ width: '70px', height: '70px', border: activeImage === img ? '2px solid #7A0016' : '1px solid #ddd', cursor: 'pointer', background: '#fdfbf7' }}
                 >
                   <img src={img} alt={`Angle ${idx + 1}`} className="img-fluid w-100 h-100" style={{ objectFit: 'cover', borderRadius: '4px' }} />
                 </div>
@@ -64,15 +71,6 @@ export const ProductSinglePage = () => {
                 ))}
               </div>
               <span className="text-muted small">(4.9/5 Rating from 120+ Verified Buyers)</span>
-            </div>
-
-            <div className="price-box mb-3">
-              <span className="h3 font-weight-bold mr-2" style={{ color: '#7A0016' }}>₹{product.price.toLocaleString()}</span>
-              {product.originalPrice && (
-                <span className="text-muted text-decoration-line-through h5" style={{ textDecoration: 'line-through' }}>
-                  ₹{product.originalPrice.toLocaleString()}
-                </span>
-              )}
             </div>
 
             <p className="text-muted mb-4" style={{ fontSize: '14.5px', lineHeight: '1.7' }}>

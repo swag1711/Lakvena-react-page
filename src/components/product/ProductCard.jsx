@@ -1,67 +1,104 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
+import { useCart } from '../../context/CartContext';
 
 export const ProductCard = ({ product }) => {
-  const [isActiveCard, setIsActiveCard] = useState(false);
+  const [isHovered, setIsHovered] = useState(false);
+  const [isAdded, setIsAdded] = useState(false);
+  const { addToCart } = useCart();
 
-  const handleCardClick = (e) => {
-    // Toggle active overlay on touch/click for mobile view
-    if (window.innerWidth < 992) {
-      // If clicking button inside, allow navigation/action
-      if (e.target.closest('.btn-card-action')) {
-        return;
-      }
-      setIsActiveCard(!isActiveCard);
-    }
+  const handleQuickAdd = (e) => {
+    e.stopPropagation();
+    e.preventDefault();
+    addToCart(product, 1);
+    setIsAdded(true);
+    setTimeout(() => setIsAdded(false), 2000);
   };
 
-  const whatsappText = encodeURIComponent(`Hello Lakvena Collections, I am interested in the ${product.name}.`);
+  const whatsappText = encodeURIComponent(`Hello Lakvena Collections, I am interested in ordering: ${product.name}.`);
   const whatsappUrl = `https://wa.me/917995691819?text=${whatsappText}`;
 
   return (
-    <div className="col-6 col-sm-6 col-md-4 col-lg-3 ftco-animate fadeInUp ftco-animated">
-      <div className={`product ${isActiveCard ? 'active-card' : ''}`} onClick={handleCardClick}>
-        <div className="img-prod position-relative overflow-hidden">
-          <Link to={`/product/${product.id}`}>
-            <img className="img-fluid" src={product.image} alt={product.name} />
+    <div className="col-6 col-sm-6 col-md-4 col-lg-3 mb-4 px-2 ftco-animate fadeInUp ftco-animated">
+      <div 
+        className="product-card-luxury h-100 bg-white rounded-lg overflow-hidden d-flex flex-column"
+        onMouseEnter={() => setIsHovered(true)}
+        onMouseLeave={() => setIsHovered(false)}
+        style={{ 
+          border: isHovered ? '1.5px solid #FFD700' : '1px solid rgba(212,175,55,0.25)', 
+          transform: isHovered ? 'translateY(-6px)' : 'translateY(0)',
+          boxShadow: isHovered ? '0 12px 30px rgba(122,0,22,0.15)' : '0 2px 10px rgba(0,0,0,0.04)',
+          transition: 'all 0.3s ease' 
+        }}
+      >
+        {/* Crisp Product Image Container */}
+        <div className="img-prod position-relative bg-light" style={{ background: '#FAF6EE', height: '210px', display: 'flex', alignItems: 'center', justifyContent: 'center', padding: '10px' }}>
+          <Link to={`/product/${product.id}`} className="w-100 h-100 d-flex align-items-center justify-content-center">
+            <img 
+              className="img-fluid" 
+              src={product.image} 
+              alt={product.name}
+              style={{ 
+                maxHeight: '100%', 
+                maxWidth: '100%',
+                objectFit: 'contain', 
+                transform: isHovered ? 'scale(1.06)' : 'scale(1)',
+                transition: 'transform 0.4s ease' 
+              }}
+            />
           </Link>
-          {product.badge && (
-            <span className={`status badge-${product.badgeType || 'primary'}`}>{product.badge}</span>
-          )}
-          <div className="overlay"></div>
 
-          {/* Action Overlay: View Details & Enquire on WhatsApp */}
-          <div className="product-card-actions">
-            <Link to={`/product/${product.id}`} className="btn-card-action btn-card-details">
-              <span className="icon-eye mr-1"></span> View Details
-            </Link>
-            <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="btn-card-action btn-card-whatsapp">
-              <span className="icon-phone mr-1"></span> Enquire on WhatsApp
-            </a>
-          </div>
+          {/* Badge Tag */}
+          {product.badge && (
+            <span 
+              className={`position-absolute top-0 left-0 m-2 badge badge-${product.badgeType || 'primary'} px-2 py-1 font-weight-bold shadow-sm`}
+              style={{ fontSize: '10px', borderRadius: '4px', zIndex: 2 }}
+            >
+              {product.badge}
+            </span>
+          )}
+
+          {/* Quick Add to Bag Floating Icon */}
+          <button
+            onClick={handleQuickAdd}
+            className={`btn btn-sm btn-quick-add position-absolute top-0 right-0 m-2 rounded-circle shadow-sm ${isAdded ? 'btn-success' : 'btn-light'}`}
+            style={{ zIndex: 3, width: '34px', height: '34px', padding: 0, display: 'flex', align-items: 'center', justify-content: 'center', border: '1px solid rgba(0,0,0,0.1)' }}
+            title={isAdded ? 'Added to Bag!' : 'Add to Shopping Bag'}
+          >
+            <span className={isAdded ? 'icon-check text-white' : 'icon-shopping_bag text-dark'} style={{ fontSize: '14px' }}></span>
+          </button>
         </div>
 
-        <div className="text py-2 px-3">
-          <h3>
-            <Link to={`/product/${product.id}`}>{product.name}</Link>
-          </h3>
-          <div className="pricing-row d-flex align-items-center justify-content-between">
-            <span className="price-badge">{product.badgeLabel || 'Premium Collection'}</span>
-            <div className="rating-stars">
-              {[...Array(product.rating || 5)].map((_, i) => (
-                <span key={i} className="ion-ios-star text-warning" style={{ fontSize: '11px' }}></span>
-              ))}
-            </div>
+        {/* Text & Actions Section */}
+        <div className="text p-2 p-md-3 d-flex flex-column flex-grow-1 justify-content-between text-center">
+          <div>
+            <h6 className="font-weight-bold mb-2 text-truncate-2" style={{ color: '#7A0016', fontSize: '13px', lineHeight: '1.35', minHeight: '35px', margin: 0 }}>
+              <Link to={`/product/${product.id}`} className="text-reset text-decoration-none">{product.name}</Link>
+            </h6>
           </div>
-          <div className="price-tag mt-1">
-            <span className="font-weight-bold" style={{ color: '#7A0016', fontSize: '15px' }}>
-              ₹{product.price.toLocaleString()}
-            </span>
-            {product.originalPrice && (
-              <span className="text-muted ml-2 text-decoration-line-through" style={{ fontSize: '12px', textDecoration: 'line-through' }}>
-                ₹{product.originalPrice.toLocaleString()}
+
+          <div>
+            {/* Rating & Tag */}
+            <div className="d-flex align-items-center justify-content-between my-2 pt-1 border-top">
+              <span className="badge badge-pill text-dark font-weight-semibold" style={{ fontSize: '10px', background: '#F7EDD4' }}>
+                {product.badgeLabel || '24ct Gold Finish'}
               </span>
-            )}
+              <div className="rating-stars">
+                {[...Array(product.rating || 5)].map((_, i) => (
+                  <span key={i} className="ion-ios-star text-warning" style={{ fontSize: '10px' }}></span>
+                ))}
+              </div>
+            </div>
+
+            {/* Mobile-Friendly Action Buttons Row */}
+            <div className="d-flex flex-column mt-2" style={{ gap: '4px' }}>
+              <Link to={`/product/${product.id}`} className="btn btn-sm font-weight-bold py-1 px-2 rounded-pill text-white text-truncate text-center" style={{ backgroundColor: '#5E0011', borderColor: '#5E0011', fontSize: '11px', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis', textAlign: 'center' }}>
+                View Details
+              </Link>
+              <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="btn btn-sm btn-success font-weight-bold py-1 px-2 rounded-pill text-white text-truncate text-center" style={{ backgroundColor: '#25D366', borderColor: '#25D366', fontSize: '11px', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis', textAlign: 'center' }}>
+                <span className="icon-phone mr-1"></span> WhatsApp Chat
+              </a>
+            </div>
           </div>
         </div>
       </div>

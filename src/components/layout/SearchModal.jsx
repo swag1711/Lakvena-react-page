@@ -54,7 +54,6 @@ export const SearchModal = () => {
                       <h6 className="mb-0 font-weight-bold" style={{ color: '#7A0016', fontSize: '14px' }}>{product.name}</h6>
                       <small className="text-muted">{product.categoryName}</small>
                     </div>
-                    <span className="ml-auto font-weight-bold" style={{ color: '#7A0016' }}>₹{product.price.toLocaleString()}</span>
                   </Link>
                 ))
               ) : searchQuery.trim() ? (

@@ -36,43 +36,17 @@ export const Navbar = () => {
 
   return (
     <>
-      {/* Top Header Contact Bar */}
-      <div className="py-2 bg-black text-white top-bar">
-        <div className="container">
-          <div className="row no-gutters d-flex align-items-center px-md-0">
-            <div className="col-lg-12 d-block">
-              <div className="row d-flex">
-                <div className="col-md-5 pr-4 d-flex topper align-items-center">
-                  <div className="icon mr-2 d-flex justify-content-center align-items-center">
-                    <span className="icon-phone2 text-warning"></span>
-                  </div>
-                  <span className="text">
-                    <a href="tel:+917995691819" className="text-white font-weight-bold">+91 79956 91819</a> (Support)
-                  </span>
-                </div>
-                <div className="col-md-7 pr-4 d-flex topper align-items-center justify-content-end">
-                  <span className="text text-warning font-weight-bold mr-3 d-none d-md-inline">
-                    ✨ Worldwide Shipping & Live Video Shopping Available!
-                  </span>
-                  <a href="https://wa.me/917995691819?text=Hello%20Lakvena%20Collections,%20I%20have%20an%20inquiry." target="_blank" rel="noopener noreferrer" className="btn btn-success btn-sm text-white px-3 font-weight-bold rounded-pill" style={{ backgroundColor: '#25D366', borderColor: '#25D366' }}>
-                    <span className="icon-phone mr-1"></span> WhatsApp Order
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
+
 
       {/* Main Navbar */}
       <nav className={`navbar navbar-expand-lg navbar-dark ftco_navbar bg-dark ftco-navbar-light ${isScrolled ? 'scrolled awake' : ''}`} id="ftco-navbar">
         <div className="container">
-          <Link className="navbar-brand font-weight-bold text-uppercase d-flex align-items-center" to="/">
-            <img src="/images/L-logo.png" alt="Lakvena Logo" style={{ width: '42px', height: '42px', borderRadius: '50%', objectFit: 'cover', marginRight: '10px', border: '2px solid #FFD700' }} />
-            <span style={{ color: '#FFD700', letterSpacing: '1px' }}>LAKVENA</span>
-            <small style={{ fontSize: '10px', color: '#fff', textTransform: 'none', marginLeft: '6px', opacity: 0.8 }} className="d-none d-sm-inline">
-              COLLECTIONS
-            </small>
+          <Link className="navbar-brand d-flex align-items-center" to="/">
+            <img src="/images/Lakvena_logo_1-removebg-preview.png" alt="Lakvena Collections" style={{ height: '52px', width: 'auto', marginRight: '12px', filter: 'drop-shadow(0 2px 8px rgba(212,175,55,0.45))' }} />
+            <div className="d-flex flex-column justify-content-center">
+              <span className="brand-title-text">LAKVENA</span>
+              <small className="brand-subtitle-text">COLLECTIONS</small>
+            </div>
           </Link>
 
           {/* Amazon Style Search Bar (Desktop View) */}
@@ -161,6 +135,25 @@ export const Navbar = () => {
           </div>
         </div>
       </nav>
+
+      {/* Mobile Always-Visible Search Bar Strip */}
+      <div className="d-lg-none py-2 px-3" style={{ background: 'rgba(15,6,6,0.98)', borderBottom: '1px solid rgba(212,175,55,0.3)' }}>
+        <form onSubmit={handleHeaderSearchSubmit} className="input-group shadow-sm">
+          <input
+            type="text"
+            className="form-control"
+            placeholder="Search harams, jhumkas, gold chains, sarees..."
+            value={headerSearchInput}
+            onChange={(e) => setHeaderSearchInput(e.target.value)}
+            style={{ borderRadius: '20px 0 0 20px', fontSize: '13px', border: '1px solid rgba(212,175,55,0.5)', background: '#ffffff', color: '#111', height: '38px', paddingLeft: '14px' }}
+          />
+          <div className="input-group-append">
+            <button type="submit" className="btn text-white font-weight-bold" style={{ backgroundColor: '#7A0016', borderRadius: '0 20px 20px 0', borderColor: 'rgba(212,175,55,0.5)', height: '38px', padding: '0 16px' }}>
+              <span className="icon-search"></span>
+            </button>
+          </div>
+        </form>
+      </div>
     </>
   );
 };
