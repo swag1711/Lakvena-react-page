@@ -12179,11 +12179,10 @@ body,
 .app-container,
 .home-page-content {
   overflow-x: hidden !important;
-  overflow-y: auto !important;
+  overflow-y: visible !important;
   height: auto !important;
   min-height: 100% !important;
-  touch-action: pan-y !important;
-  -webkit-overflow-scrolling: touch !important;
+  touch-action: auto !important;
 }
 
 .hero,
