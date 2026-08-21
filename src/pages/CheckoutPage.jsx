@@ -24,8 +24,20 @@ export const CheckoutPage = () => {
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    setIsOrdered(true);
+    const siteOrigin = typeof window !== 'undefined' ? window.location.origin : '';
+
+    const itemsText = cartItems.map((item, index) => {
+      const fullImgUrl = item.image ? (item.image.startsWith('http') ? item.image : `${siteOrigin}/${item.image.replace(/^\//, '')}`) : '';
+      return `${index + 1}. *${item.name}* (Qty: ${item.quantity})\n   🖼️ Image: ${fullImgUrl}`;
+    }).join('\n\n');
+
+    const waMessage = `Hello Lakvena Collections! 👋\n\nI would like to place an order for the following items:\n\n${itemsText}\n\n📦 *Customer & Shipping Details:*\n👤 Name: ${formData.firstName} ${formData.lastName}\n📞 Phone: ${formData.phone}\n📧 Email: ${formData.email}\n🏠 Address: ${formData.address}, ${formData.city}, ${formData.state} - ${formData.pincode}\n💳 Payment Method: ${formData.paymentMethod === 'whatsapp' ? 'WhatsApp / UPI' : 'Cash on Delivery (COD)'}\n\nPlease confirm availability and dispatch details. Thank you!`;
+
+    const waUrl = `https://api.whatsapp.com/send?phone=918500033085&text=${encodeURIComponent(waMessage)}`;
+
     clearCart();
+    window.open(waUrl, '_blank');
+    setIsOrdered(true);
   };
 
   if (isOrdered) {

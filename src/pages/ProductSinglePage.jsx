@@ -29,8 +29,12 @@ export const ProductSinglePage = () => {
     setTimeout(() => setIsAdded(false), 2500);
   };
 
-  const whatsappText = encodeURIComponent(`Hello Lakvena Collections, I am interested in ordering: ${product.name}.`);
-  const whatsappUrl = `https://wa.me/917995691819?text=${whatsappText}`;
+  const siteOrigin = typeof window !== 'undefined' ? window.location.origin : '';
+  const fullImgUrl = activeImage ? (activeImage.startsWith('http') ? activeImage : `${siteOrigin}/${activeImage.replace(/^\//, '')}`) : '';
+  const fullProdUrl = typeof window !== 'undefined' ? window.location.href : `${siteOrigin}/product/${product.id}`;
+
+  const whatsappText = `Hello Lakvena Collections! 👋\n\nI am interested in inquiring about this item:\n\n✨ *${product.name}*\n🏷️ Category: ${product.categoryName || '24ct Gold Finish'}\n\n🖼️ *Item Image:* ${fullImgUrl}\n🔗 *Product Page:* ${fullProdUrl}\n\nPlease share price, availability & ordering process. Thank you!`;
+  const whatsappUrl = `https://api.whatsapp.com/send?phone=918500033085&text=${encodeURIComponent(whatsappText)}`;
 
   return (
     <div className="product-single-page py-5 bg-light">

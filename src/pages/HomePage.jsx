@@ -35,12 +35,12 @@ export const HomePage = () => {
   return (
     <div className="home-page-content">
       {/* ================= HERO SECTION ================= */}
-      <section id="home-section" className="hero position-relative overflow-hidden">
-        <div className="home-slider owl-carousel d-block">
-          <div className="slider-item d-flex align-items-center py-5" style={{ backgroundImage: 'url(/images/L-bg1.png)', backgroundSize: 'cover', backgroundPosition: 'center center', minHeight: 'calc(100vh - 80px)' }}>
+      <section id="home-section" className="hero position-relative" style={{ touchAction: 'pan-y' }}>
+        <div className="home-slider d-block" style={{ touchAction: 'pan-y' }}>
+          <div className="slider-item d-flex align-items-center py-5" style={{ backgroundImage: 'url(/images/L-bg1.png)', backgroundSize: 'cover', backgroundPosition: 'center center', minHeight: 'calc(100vh - 80px)', touchAction: 'pan-y' }}>
             <div className="overlay" style={{ background: 'linear-gradient(135deg, rgba(10,4,4,0.80) 0%, rgba(60,10,20,0.88) 100%)' }}></div>
             <div className="container py-4">
-              <div className="row slider-text justify-content-center align-items-center">
+              <div className="row slider-text justify-content-center align-items-center" style={{ touchAction: 'pan-y' }}>
                 <div className="col-12 col-md-10 col-lg-8 ftco-animate text-center px-3">
                   {/* Rotating Emblem Logo */}
                   <div className="hero-graphic mb-3 mx-auto" style={{ width: '100px', height: '100px' }}>

@@ -15,8 +15,12 @@ export const ProductCard = ({ product }) => {
     setTimeout(() => setIsAdded(false), 2000);
   };
 
-  const whatsappText = encodeURIComponent(`Hello Lakvena Collections, I am interested in ordering: ${product.name}.`);
-  const whatsappUrl = `https://wa.me/917995691819?text=${whatsappText}`;
+  const siteOrigin = typeof window !== 'undefined' ? window.location.origin : '';
+  const fullImgUrl = product.image ? (product.image.startsWith('http') ? product.image : `${siteOrigin}/${product.image.replace(/^\//, '')}`) : '';
+  const fullProdUrl = `${siteOrigin}/product/${product.id}`;
+
+  const whatsappText = `Hello Lakvena Collections! 👋\n\nI am interested in inquiring about this item:\n\n✨ *${product.name}*\n🏷️ Category: ${product.category || '24ct Gold Finish'}\n\n🖼️ *Item Image:* ${fullImgUrl}\n🔗 *Product Page:* ${fullProdUrl}\n\nPlease share price, availability & delivery details. Thank you!`;
+  const whatsappUrl = `https://api.whatsapp.com/send?phone=918500033085&text=${encodeURIComponent(whatsappText)}`;
 
   return (
     <div className="col-6 col-sm-6 col-md-4 col-lg-3 mb-4 px-2 ftco-animate fadeInUp ftco-animated">
@@ -32,18 +36,22 @@ export const ProductCard = ({ product }) => {
         }}
       >
         {/* Crisp Product Image Container */}
-        <div className="img-prod position-relative bg-light" style={{ background: '#FAF6EE', height: '210px', display: 'flex', alignItems: 'center', justifyContent: 'center', padding: '10px' }}>
+        <div className="img-prod position-relative" style={{ background: 'linear-gradient(135deg, #FBF8F1 0%, #F1E5CF 50%, #E9DAC0 100%)', height: '210px', display: 'flex', alignItems: 'center', justifyContent: 'center', padding: '12px', borderBottom: '1.5px solid #D4AF37' }}>
           <Link to={`/product/${product.id}`} className="w-100 h-100 d-flex align-items-center justify-content-center">
             <img 
-              className="img-fluid" 
+              className="img-fluid rounded" 
               src={product.image} 
               alt={product.name}
               style={{ 
                 maxHeight: '100%', 
                 maxWidth: '100%',
                 objectFit: 'contain', 
+                backgroundColor: '#FFFFFF',
+                padding: '6px',
+                border: isHovered ? '1.5px solid #FFD700' : '1.5px solid rgba(212,175,55,0.45)',
+                boxShadow: isHovered ? '0 8px 22px rgba(122, 0, 22, 0.2), 0 0 15px rgba(255, 215, 0, 0.5)' : '0 4px 12px rgba(0,0,0,0.08)',
                 transform: isHovered ? 'scale(1.06)' : 'scale(1)',
-                transition: 'transform 0.4s ease' 
+                transition: 'all 0.4s ease' 
               }}
             />
           </Link>

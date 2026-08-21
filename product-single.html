@@ -11,19 +11,25 @@
     <meta name="author" content="Lakvena Collections">
     <meta name="robots" content="index, follow">
 
-    <!-- Open Graph / Facebook / WhatsApp -->
+    <!-- Open Graph / Facebook / WhatsApp Link Sharing Preview -->
     <meta property="og:type" content="product">
     <meta property="og:site_name" content="Lakvena Collections">
-    <meta property="og:title" content="Lakvena Collections - 1 Gram Gold Jewellery">
-    <meta property="og:description" content="Lakvena Collections - 1 Gram Gold Jewellery. Elegance Woven with Tradition.">
-    <meta property="og:image" content="images/Lakvena_logo_1-removebg-preview.png">
-    <meta property="og:url" content="product-single.html">
+    <meta property="og:title" content="Lakvena Collections - 1-Gram & 24ct Gold Finish Jewellery">
+    <meta property="og:description" content="View product details, specifications, and WhatsApp ordering for Lakvena Collections' exclusive 1-gram gold jewellery.">
+    <meta property="og:image" content="images/cat-3d-jhumka.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Lakvena Collections 24ct Gold Finish Jewellery">
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Lakvena Collections - 1 Gram Gold Jewellery">
-    <meta name="twitter:description" content="View product details, fabric specifications, zari work, and pricing for Lakvena Collections' exclusive 1-gram gold jewellery and temple harams.">
-    <meta name="twitter:image" content="images/Lakvena_logo_1-removebg-preview.png">
+    <meta name="twitter:title" content="Lakvena Collections - 1-Gram & 24ct Gold Finish Jewellery">
+    <meta name="twitter:description" content="View product details, specifications, and WhatsApp ordering for Lakvena Collections' exclusive 1-gram gold jewellery.">
+    <meta name="twitter:image" content="images/cat-3d-jhumka.jpg">
+
+    <!-- WhatsApp Link Sharing Image Fallback -->
+    <link rel="image_src" href="images/cat-3d-jhumka.jpg">
     
             <!-- Favicon & Web Icons for GoDaddy & Browsers -->
     <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
@@ -1122,8 +1128,13 @@
       if (mainImg) mainImg.src = prod.img;
       if (mainPopup) mainPopup.href = prod.img;
       if (waEl) {
-        var waText = "Hello Lakvena Collections! I am interested in: *" + encodeURIComponent(prod.title) + "*. Please share more details.";
-        waEl.href = "https://api.whatsapp.com/send?phone=918500033085&text=" + waText;
+        var siteOrigin = window.location.origin;
+        var fullImgUrl = prod.img.startsWith('http') ? prod.img : (siteOrigin + '/' + prod.img.replace(/^\//, ''));
+        var fullProdUrl = window.location.href;
+        
+        var waMessage = "Hello Lakvena Collections! 👋\n\nI am interested in inquiring about this item:\n\n✨ *" + prod.title + "*\n🏷️ Finish: " + prod.price + "\n\n🖼️ *Item Image:* " + fullImgUrl + "\n🔗 *Product Page:* " + fullProdUrl + "\n\nPlease share availability, pricing, and ordering process. Thank you!";
+        
+        waEl.href = "https://api.whatsapp.com/send?phone=918500033085&text=" + encodeURIComponent(waMessage);
       }
     }
   });

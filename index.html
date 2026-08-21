@@ -12,19 +12,25 @@
     <meta name="author" content="Lakvena Collections">
     <meta name="robots" content="index, follow">
 
-    <!-- Open Graph / Facebook / WhatsApp -->
+    <!-- Open Graph / Facebook / WhatsApp Link Sharing Preview -->
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Lakvena Collections">
-    <meta property="og:title" content="Lakvena Collections - 1 Gram Gold Jewellery">
-    <meta property="og:description" content="Lakvena Collections - 1 Gram Gold Jewellery. Elegance Woven with Tradition.">
-    <meta property="og:image" content="images/Lakvena_logo_1-removebg-preview.png">
-    <meta property="og:url" content="index.html">
+    <meta property="og:title" content="Lakvena Collections - 1-Gram & 24ct Gold Finish Jewellery">
+    <meta property="og:description" content="Discover exquisite traditional Indian 1-gram gold and 24ct gold finish harams, jhumkas, chokers, bangles, and bridal sets. Order directly via WhatsApp!">
+    <meta property="og:image" content="images/cat-3d-jhumka.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Lakvena Collections 24ct Gold Finish Jewellery">
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Lakvena Collections - 1 Gram Gold Jewellery">
-    <meta name="twitter:description" content="Discover timeless elegance with Lakvena Collections. Explore pure silk jewellerys, bridal wear, and handcrafted 1-gram gold jewellery.">
-    <meta name="twitter:image" content="images/Lakvena_logo_1-removebg-preview.png">
+    <meta name="twitter:title" content="Lakvena Collections - 1-Gram & 24ct Gold Finish Jewellery">
+    <meta name="twitter:description" content="Discover exquisite traditional Indian 1-gram gold harams, jhumkas, chokers, bangles, and bridal sets. Order via WhatsApp!">
+    <meta name="twitter:image" content="images/cat-3d-jhumka.jpg">
+
+    <!-- WhatsApp & Social Link Sharing Image Fallback -->
+    <link rel="image_src" href="images/cat-3d-jhumka.jpg">
 
             <!-- Favicon & Web Icons for GoDaddy & Browsers -->
     <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
@@ -1095,8 +1101,8 @@
                     <div class="row ftco-services mt-4">
                         <div class="col-lg-4 text-center d-flex align-self-stretch ftco-animate mb-3 mb-lg-0">
                             <div class="media block-6 services p-3" style="background: #ffffff; border-radius: 14px; box-shadow: 0 6px 20px rgba(0,0,0,0.05); border: 1px solid rgba(212,175,55,0.3); width: 100%;">
-                                <div class="icon d-flex justify-content-center align-items-center mb-3" style="color: #7A0016;">
-                                    <span class="flaticon-002-recommended"></span>
+                                <div class="icon d-flex justify-content-center align-items-center mb-3" style="color: #7A0016; font-size: 32px;">
+                                    <span class="icon-verified_user"></span>
                                 </div>
                                 <div class="media-body">
                                     <h3 class="heading" style="font-size: 14.5px; font-weight: 700; color: #7A0016;">Trusted Quality</h3>
@@ -1107,8 +1113,8 @@
 
                         <div class="col-lg-4 text-center d-flex align-self-stretch ftco-animate mb-3 mb-lg-0">
                             <div class="media block-6 services p-3" style="background: #ffffff; border-radius: 14px; box-shadow: 0 6px 20px rgba(0,0,0,0.05); border: 1px solid rgba(212,175,55,0.3); width: 100%;">
-                                <div class="icon d-flex justify-content-center align-items-center mb-3" style="color: #7A0016;">
-                                    <span class="flaticon-001-box"></span>
+                                <div class="icon d-flex justify-content-center align-items-center mb-3" style="color: #7A0016; font-size: 32px;">
+                                    <span class="icon-gift"></span>
                                 </div>
                                 <div class="media-body">
                                     <h3 class="heading" style="font-size: 14.5px; font-weight: 700; color: #7A0016;">Premium Packaging</h3>
@@ -1119,8 +1125,8 @@
 
                         <div class="col-lg-4 text-center d-flex align-self-stretch ftco-animate mb-3 mb-lg-0">
                             <div class="media block-6 services p-3" style="background: #ffffff; border-radius: 14px; box-shadow: 0 6px 20px rgba(0,0,0,0.05); border: 1px solid rgba(212,175,55,0.3); width: 100%;">
-                                <div class="icon d-flex justify-content-center align-items-center mb-3" style="color: #7A0016;">
-                                    <span class="flaticon-003-medal"></span>
+                                <div class="icon d-flex justify-content-center align-items-center mb-3" style="color: #7A0016; font-size: 32px;">
+                                    <span class="icon-heart"></span>
                                 </div>
                                 <div class="media-body">
                                     <h3 class="heading" style="font-size: 14.5px; font-weight: 700; color: #7A0016;">Customer Happiness</h3>
@@ -1907,11 +1913,16 @@
         });
       }
 
-      // Enquire Now button -> Direct WhatsApp
+      // Enquire Now button -> Direct WhatsApp with Image Link
       var enquireBtn = card.querySelector('.buy-now');
       if (enquireBtn) {
-        var waText = "Hello Lakvena Collections! I am interested in: *" + encodeURIComponent(prodData.title) + "*. Please provide more details.";
-        enquireBtn.href = "https://api.whatsapp.com/send?phone=918500033085&text=" + waText;
+        var siteOrigin = window.location.origin;
+        var fullImgUrl = prodData.img.startsWith('http') ? prodData.img : (siteOrigin + '/' + prodData.img.replace(/^\//, ''));
+        var fullProdUrl = siteOrigin + '/product-single.html?id=' + prodData.id;
+        
+        var waMessage = "Hello Lakvena Collections! 👋\n\nI am interested in inquiring about this item:\n\n✨ *" + prodData.title + "*\n🏷️ Category: " + prodData.category + "\n\n🖼️ *Item Image:* " + fullImgUrl + "\n🔗 *Product Page:* " + fullProdUrl + "\n\nPlease provide pricing, availability & delivery details. Thank you!";
+        
+        enquireBtn.href = "https://api.whatsapp.com/send?phone=918500033085&text=" + encodeURIComponent(waMessage);
         enquireBtn.target = "_blank";
       }
     });

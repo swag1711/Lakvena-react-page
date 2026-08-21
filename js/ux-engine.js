@@ -164,7 +164,7 @@
       }
     });
 
-    $(document).on('click touchstart', function (e) {
+    $(document).on('click', function (e) {
       if ($(window).width() < 992) {
         if (!$(e.target).closest('#ftco-navbar').length) {
           var $ftcoNav = $('#ftco-nav');
