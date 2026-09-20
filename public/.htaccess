@@ -1,0 +1,12 @@
+# Prevent Directory Folder Indexing
+Options -Indexes
+DirectoryIndex index.html
+
+# Rewrite Extensionless URLs to HTML files
+RewriteEngine On
+RewriteBase /
+
+# Rewrite /shop -> shop.html, /about -> about.html, etc.
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}\.html -f
+RewriteRule ^([^/]+)/?$ $1.html [L]

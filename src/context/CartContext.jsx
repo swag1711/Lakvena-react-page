@@ -10,7 +10,7 @@ export const CartProvider = ({ children }) => {
     return savedCart ? JSON.parse(savedCart) : [
       {
         id: 1,
-        name: "Kanchipuram Silk Saree",
+        name: "Lakvena Ruby & Emerald Kundan Antique Jhumka Set",
         price: 14999,
         quantity: 1,
         image: "/images/L1-p1.png",

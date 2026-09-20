@@ -45,7 +45,7 @@ export const Footer = () => {
             <div className="ftco-footer-widget mb-4">
               <h2 className="ftco-heading-2 text-warning font-weight-bold">Lakvena Collections</h2>
               <p style={{ color: 'rgba(255,255,255,0.7)', fontSize: '14px', lineHeight: '1.8' }}>
-                Lakvena Collections is a premium fashion destination offering timeless sarees and carefully curated collections that blend traditional elegance with modern style. We are committed to quality, craftsmanship, and creating beautiful experiences for every celebration.
+                Lakvena Collections is a premium fashion destination offering timeless 1-gram gold jewellery and carefully curated collections that blend traditional elegance with modern style. We are committed to quality, craftsmanship, and creating beautiful experiences for every celebration.
               </p>
               <ul className="ftco-footer-social list-unstyled float-md-left float-lft mt-4 d-flex">
                 <li className="mr-2">
@@ -76,11 +76,12 @@ export const Footer = () => {
             <div className="ftco-footer-widget mb-4 ml-md-5">
               <h2 className="ftco-heading-2 text-warning">Quick Links</h2>
               <ul className="list-unstyled">
-                <li><Link to="/shop" className="py-2 d-block">All Sarees Collection</Link></li>
-                <li><Link to="/shop" className="py-2 d-block">Kanchipuram Silk Sarees</Link></li>
+                <li><Link to="/shop" className="py-2 d-block">Temple Harams &amp; Necklaces</Link></li>
+                <li><Link to="/shop" className="py-2 d-block">Antique Kundan Jhumkas</Link></li>
                 <li><Link to="/shop" className="py-2 d-block">1-Gram Gold Jewellery</Link></li>
                 <li><Link to="/about" className="py-2 d-block">Our Brand Story</Link></li>
                 <li><Link to="/contact" className="py-2 d-block">Store Locations</Link></li>
+                <li><Link to="/crm" className="py-2 d-block text-warning font-weight-bold">Store Leads &amp; CRM 👥</Link></li>
               </ul>
             </div>
           </div>
@@ -123,9 +124,14 @@ export const Footer = () => {
             <p style={{ color: 'rgba(255,255,255,0.6)', fontSize: '13px' }}>
               Copyright &copy; {new Date().getFullYear()} Lakvena Collections. All rights reserved. | Elegance Woven with Tradition
             </p>
-            <button onClick={scrollToTop} className="btn btn-sm btn-outline-warning rounded-pill mt-2">
-              <span className="icon-arrow-up mr-1"></span> Back to Top
-            </button>
+            <div className="d-flex align-items-center justify-content-center flex-wrap mt-2" style={{ gap: '10px' }}>
+              <Link to="/crm" className="btn btn-sm font-weight-bold rounded-pill text-white shadow-sm px-3 py-1.5" style={{ backgroundColor: '#7A0016', border: '1.5px solid #FFD700', fontSize: '12.5px' }}>
+                👥 Store Leads &amp; CRM Dashboard
+              </Link>
+              <button onClick={scrollToTop} className="btn btn-sm btn-outline-warning rounded-pill px-3 py-1.5">
+                <span className="icon-arrow-up mr-1"></span> Back to Top
+              </button>
+            </div>
           </div>
         </div>
       </div>

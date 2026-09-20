@@ -118,7 +118,7 @@ export const CartPage = () => {
             <div className="col-md-6 text-center bg-white p-5 rounded-lg shadow-sm">
               <span className="icon-shopping_cart text-muted mb-3 d-block" style={{ fontSize: '64px' }}></span>
               <h4 className="font-weight-bold mb-2">Your Cart is Currently Empty</h4>
-              <p className="text-muted mb-4">Explore our signature sarees and 1-gram gold jewellery collections.</p>
+              <p className="text-muted mb-4">Explore our signature 24ct gold finish and 1-gram gold jewellery collections.</p>
               <Link to="/shop" className="btn btn-primary px-5 py-3 rounded-pill font-weight-bold">
                 Start Shopping Now <i className="icon-arrow-right ml-1"></i>
               </Link>

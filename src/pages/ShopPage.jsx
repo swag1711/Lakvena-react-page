@@ -15,13 +15,12 @@ export const ShopPage = () => {
   const ITEMS_PER_PAGE = 12;
 
   const categories = [
-    { id: 'all', name: 'All Collections', count: productsData.length },
-    { id: 'jhumka', name: 'Temple Jhumkas', tag: 'jhumka' },
-    { id: 'haram', name: 'Harams & Necklaces', tag: 'haram' },
-    { id: 'choker', name: 'Choker Sets', tag: 'choker' },
-    { id: 'chandbali', name: 'Chandbalis & Drops', tag: 'chandbali' },
-    { id: 'bangles', name: 'Bangles & Bracelets', tag: 'bangles' },
-    { id: 'sarees', name: 'Silk & Organza Sarees', tag: 'saree' }
+    { id: 'all', name: 'All Collection', tag: 'all' },
+    { id: 'harams', name: 'Temple Harams', tag: 'haram' },
+    { id: 'jhumkas', name: 'Kundan Jhumkas', tag: 'jhumka' },
+    { id: 'chokers', name: 'Chokers & Sets', tag: 'choker' },
+    { id: 'bangles', name: 'Bangles & Kadas', tag: 'bangle' },
+    { id: 'chains', name: 'Gold Chains', tag: 'chain' }
   ];
 
   // Save state to sessionStorage
@@ -139,7 +138,7 @@ export const ShopPage = () => {
               <input
                 type="text"
                 className="form-control border-left-0 pl-0"
-                placeholder="Search jhumkas, harams, chokers, silk sarees..."
+                placeholder="Search jhumkas, harams, chokers, 1-gram gold..."
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 style={{ boxShadow: 'none' }}

@@ -1,15 +1,14 @@
-export const productsData = [
   {
     id: 1,
-    name: "Kanchipuram Silk Saree",
-    category: "kanchipuram",
-    categoryName: "Kanchipuram Silk",
-    price: 14999,
-    originalPrice: 18999,
+    name: "Lakvena Ruby & Emerald Kundan Antique Jhumka Set",
+    category: "jhumkas",
+    categoryName: "Kundan Jhumkas",
+    price: 3499,
+    originalPrice: 4999,
     rating: 5,
     badge: "New",
     badgeType: "primary",
-    badgeLabel: "Premium Collection",
+    badgeLabel: "24ct Gold Finish",
     image: "/images/L1-p1.png",
     gallery: [
       "/images/L1-p1.png",
@@ -17,23 +16,23 @@ export const productsData = [
       "/images/L-about1.png",
       "/images/L-bg1.png"
     ],
-    description: "Pure Kanchipuram Silk Saree woven with rich zari borders and traditional peacock & temple motifs. Includes unstitched matching blouse piece.",
-    fabric: "100% Pure Mulberry Silk",
-    zari: "Pure Zari Work",
-    length: "6.3 Meters (With Blouse)",
-    care: "Dry Clean Only"
+    description: "Royal 24ct gold plated antique jhumka earrings set with ruby cabochons, emerald accents & pearl fringe drops. Perfect for weddings & festive occasions.",
+    fabric: "24ct Micro Gold Finish",
+    zari: "Kundan & Ruby Stones",
+    length: "Antique Gold Plating",
+    care: "Wipe with Soft Cloth"
   },
   {
     id: 2,
-    name: "Designer Party Wear Saree",
-    category: "partywear",
-    categoryName: "Party Wear",
+    name: "Royal Temple Lakshmi Long Haram Necklace",
+    category: "harams",
+    categoryName: "Temple Harams",
     price: 8999,
     originalPrice: 11999,
     rating: 5,
     badge: "Trending",
     badgeType: "warning",
-    badgeLabel: "Exclusive Collection",
+    badgeLabel: "Exclusive Haram",
     image: "/images/L1-p2.png",
     gallery: [
       "/images/L1-p2.png",
@@ -41,11 +40,11 @@ export const productsData = [
       "/images/L-about1.png",
       "/images/L1-p3.png"
     ],
-    description: "Elegant designer saree adorned with intricate hand embroidery and stone work. Perfect for weddings, sangeet and grand receptions.",
-    fabric: "Organza Silk Blend",
-    zari: "Fine Cutdana & Zardozi",
-    length: "6.3 Meters (With Blouse)",
-    care: "Dry Clean Only"
+    description: "Traditional 1-gram gold temple haram featuring sculpted Goddess Lakshmi pendant, peacock motifs, and ruby emerald cabochons.",
+    fabric: "1-Gram Micro Gold Finish",
+    zari: "Ruby & Emerald Kemp Stones",
+    length: "24-inch Long Chain",
+    care: "Store in Air-tight Pouch"
   },
   {
     id: 3,
@@ -97,15 +96,15 @@ export const productsData = [
   },
   {
     id: 5,
-    name: "Banarasi Pure Silk Saree",
-    category: "banarasi",
-    categoryName: "Banarasi Silk",
-    price: 13499,
-    originalPrice: 16999,
+    name: "CZ Diamond Choker & Earrings Set",
+    category: "chokers",
+    categoryName: "CZ Chokers",
+    price: 6499,
+    originalPrice: 8999,
     rating: 5,
     badge: "Exclusive",
     badgeType: "info",
-    badgeLabel: "Banarasi Royal",
+    badgeLabel: "Royal Choker",
     image: "/images/L-about1.png",
     gallery: [
       "/images/L-about1.png",
@@ -113,23 +112,23 @@ export const productsData = [
       "/images/L1-p2.png",
       "/images/L-bg1.png"
     ],
-    description: "Authentic Banarasi Brocade Silk Saree with golden kadwa weave floral jaal pattern.",
-    fabric: "Katan Pure Silk",
-    zari: "Gold Zari Weave",
-    length: "6.3 Meters (With Blouse)",
-    care: "Dry Clean Only"
+    description: "Statement 24ct gold finish pave CZ diamond choker necklace with emerald center stone and matching dangle drop earrings.",
+    fabric: "24ct Gold Micro Plated",
+    zari: "AAA Grade CZ Diamonds",
+    length: "Adjustable Velvet Back Strap",
+    care: "Keep Away from Moisture"
   },
   {
     id: 6,
-    name: "Organza Embroidery Saree",
-    category: "organza",
-    categoryName: "Organza Silk",
-    price: 6499,
-    originalPrice: 8499,
+    name: "Divine Emerald Pendant Gold Chain",
+    category: "chains",
+    categoryName: "Gold Chains",
+    price: 2999,
+    originalPrice: 3999,
     rating: 5,
     badge: "Lightweight",
     badgeType: "secondary",
-    badgeLabel: "Festive Collection",
+    badgeLabel: "Daily Wear",
     image: "/images/L-bg1.png",
     gallery: [
       "/images/L-bg1.png",
@@ -137,11 +136,11 @@ export const productsData = [
       "/images/L1-p3.png",
       "/images/L1-p4.png"
     ],
-    description: "Sheer Organza Silk Saree featuring delicate resham thread embroidery and scalloped zari borders.",
-    fabric: "Pure Sheer Organza",
-    zari: "Resham & Metallic Thread",
-    length: "6.3 Meters (With Blouse)",
-    care: "Dry Clean Only"
+    description: "Sleek 1-gram gold chain featuring an emerald kundan lotus pendant with pearl teardrop.",
+    fabric: "1-Gram Gold Polish",
+    zari: "Emerald Cabochon & Pearls",
+    length: "18-inch Gold Chain",
+    care: "Wipe Dry After Use"
   },
   {
     id: 27,

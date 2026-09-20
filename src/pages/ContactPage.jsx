@@ -10,7 +10,7 @@ export const ContactPage = () => {
             <span className="shop-sub-tagline mb-2 d-inline-block">STORE LOCATIONS &amp; SUPPORT</span>
             <h2 className="shop-main-heading mb-2">Visit Our Flagship Hubs</h2>
             <p className="text-muted lead" style={{ fontSize: '16px' }}>
-              Experience our pure Kanchipuram silk sarees and 1-gram gold jewellery in person, or schedule a Live Video Call Consultation.
+              Experience our 24ct gold finish and 1-gram gold jewellery in person, or schedule a Live Video Call Consultation.
             </p>
           </div>
         </div>

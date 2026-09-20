@@ -150,7 +150,13 @@
     });
 
     var lastScrollTop = 0;
-    $(window).on('scroll', function () {
+    $(window).on('scroll load', function () {
+      // Update Top Gold Scroll Progress Bar Line
+      var winScroll = $(window).scrollTop();
+      var height = $(document).height() - $(window).height();
+      var scrolled = height > 0 ? (winScroll / height) * 100 : 0;
+      $('#scrollProgressBar').css('width', scrolled + '%');
+
       if ($(window).width() < 992) {
         var st = $(this).scrollTop();
         if (Math.abs(lastScrollTop - st) > 15) {

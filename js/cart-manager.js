@@ -69,7 +69,7 @@
         toast.style.cssText = 'position:fixed; bottom:30px; right:30px; background:#8B0000; color:#fff; padding:14px 22px; border-radius:50px; box-shadow:0 8px 25px rgba(0,0,0,0.35); z-index:99999; font-weight:600; font-size:14px; display:flex; align-items:center; gap:8px; transition:all 0.3s ease; transform:translateY(100px); opacity:0; border:1px solid #D4AF37;';
         document.body.appendChild(toast);
       }
-      toast.innerHTML = '<span style="color:#25D366; font-size:18px;">✓</span> ' + message + ' <a href="cart.html" style="color:#FFF6D6; text-decoration:underline; margin-left:8px;">View Cart</a>';
+      toast.innerHTML = '<span style="color:#25D366; font-size:18px;">✓</span> ' + message + ' <a href="/cart" style="color:#FFF6D6; text-decoration:underline; margin-left:8px;">View Cart</a>';
       toast.style.transform = 'translateY(0)';
       toast.style.opacity = '1';
       setTimeout(function () {

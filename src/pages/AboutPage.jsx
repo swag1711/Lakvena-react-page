@@ -33,27 +33,36 @@ export const AboutPage = () => {
               Preserving Indian Artistry &amp; Heritage
             </h3>
             <p className="text-muted" style={{ fontSize: '15px', lineHeight: '1.8' }}>
-              From master weavers in Kanchipuram and Banaras to skilled goldsmiths in South India, every product in our catalog undergoes rigorous quality checks. We believe that a saree is not just attire—it is an heirloom passed down through generations.
+              From skilled goldsmiths and master artisans in South India, every product in our catalog undergoes rigorous quality checks. We believe that a piece of jewellery is not just an ornament—it is an heirloom passed down through generations.
             </p>
 
-            {/* 3 Core Value Pillars */}
+            {/* 3 Core Brand Value Pillars */}
             <div className="row mt-4">
-              <div className="col-4 text-center">
-                <div className="p-2 rounded" style={{ background: '#FAF6EE', border: '1px solid rgba(212,175,55,0.3)' }}>
-                  <span className="icon-check text-success font-weight-bold" style={{ fontSize: '20px' }}></span>
-                  <h6 className="font-weight-bold mt-2 mb-0" style={{ fontSize: '12px', color: '#5E0011' }}>Trusted Quality</h6>
+              <div className="col-md-4 mb-3">
+                <div className="p-3 bg-white rounded shadow-sm h-100" style={{ border: '1px solid rgba(212,175,55,0.3)', borderTop: '3px solid #7A0016' }}>
+                  <span className="icon-star text-warning font-weight-bold" style={{ fontSize: '22px' }}></span>
+                  <h6 className="font-weight-bold mt-2 mb-1" style={{ fontSize: '13px', color: '#7A0016' }}>24ct Micro Gold Plating</h6>
+                  <p className="text-muted small mb-0" style={{ fontSize: '11.5px', lineHeight: '1.4' }}>
+                    Dipped in 24-karat micro gold plating with an anti-tarnish protective layer for lasting gold luster.
+                  </p>
                 </div>
               </div>
-              <div className="col-4 text-center">
-                <div className="p-2 rounded" style={{ background: '#FAF6EE', border: '1px solid rgba(212,175,55,0.3)' }}>
-                  <span className="icon-gift text-danger font-weight-bold" style={{ fontSize: '20px' }}></span>
-                  <h6 className="font-weight-bold mt-2 mb-0" style={{ fontSize: '12px', color: '#5E0011' }}>Premium Packaging</h6>
+              <div className="col-md-4 mb-3">
+                <div className="p-3 bg-white rounded shadow-sm h-100" style={{ border: '1px solid rgba(212,175,55,0.3)', borderTop: '3px solid #7A0016' }}>
+                  <span className="icon-verified_user text-warning font-weight-bold" style={{ fontSize: '22px' }}></span>
+                  <h6 className="font-weight-bold mt-2 mb-1" style={{ fontSize: '13px', color: '#7A0016' }}>Hand-Set Kemp &amp; CZ</h6>
+                  <p className="text-muted small mb-0" style={{ fontSize: '11.5px', lineHeight: '1.4' }}>
+                    AAA CZ diamonds, ruby cabochons, and cultured pearls hand-set by South Indian artisans.
+                  </p>
                 </div>
               </div>
-              <div className="col-4 text-center">
-                <div className="p-2 rounded" style={{ background: '#FAF6EE', border: '1px solid rgba(212,175,55,0.3)' }}>
-                  <span className="icon-heart text-warning font-weight-bold" style={{ fontSize: '20px' }}></span>
-                  <h6 className="font-weight-bold mt-2 mb-0" style={{ fontSize: '12px', color: '#5E0011' }}>Customer Joy</h6>
+              <div className="col-md-4 mb-3">
+                <div className="p-3 bg-white rounded shadow-sm h-100" style={{ border: '1px solid rgba(212,175,55,0.3)', borderTop: '3px solid #7A0016' }}>
+                  <span className="icon-map-marker text-warning font-weight-bold" style={{ fontSize: '22px' }}></span>
+                  <h6 className="font-weight-bold mt-2 mb-1" style={{ fontSize: '13px', color: '#7A0016' }}>Flagships &amp; Live Video</h6>
+                  <p className="text-muted small mb-0" style={{ fontSize: '11.5px', lineHeight: '1.4' }}>
+                    Visit our stores in Hyderabad &amp; Vizag or book a 1-on-1 video shopping session.
+                  </p>
                 </div>
               </div>
             </div>

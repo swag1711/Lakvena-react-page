@@ -7,6 +7,7 @@ export const Navbar = () => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [headerSearchInput, setHeaderSearchInput] = useState('');
+  const [scrollProgress, setScrollProgress] = useState(0);
   
   const location = useLocation();
   const { cartCount } = useCart();
@@ -14,7 +15,12 @@ export const Navbar = () => {
 
   useEffect(() => {
     const handleScroll = () => {
-      if (window.scrollY > 80) {
+      const winScroll = window.scrollY;
+      const height = document.documentElement.scrollHeight - window.innerHeight;
+      const scrolled = height > 0 ? (winScroll / height) * 100 : 0;
+      setScrollProgress(scrolled);
+
+      if (winScroll > 80) {
         setIsScrolled(true);
       } else {
         setIsScrolled(false);
@@ -36,7 +42,21 @@ export const Navbar = () => {
 
   return (
     <>
-
+      {/* Top Gold Scroll Progress Bar Line */}
+      <div 
+        style={{ 
+          position: 'fixed', 
+          top: 0, 
+          left: 0, 
+          width: `${scrollProgress}%`, 
+          height: '3.5px', 
+          background: 'linear-gradient(90deg, #FFD700 0%, #E6C200 50%, #FFD700 100%)', 
+          zIndex: 99999999, 
+          boxShadow: '0 0 10px rgba(255, 215, 0, 0.9)', 
+          transition: 'width 0.08s ease-out', 
+          pointerEvents: 'none' 
+        }} 
+      />
 
       {/* Main Navbar */}
       <nav className={`navbar navbar-expand-lg navbar-dark ftco_navbar bg-dark ftco-navbar-light ${isScrolled ? 'scrolled awake' : ''}`} id="ftco-navbar">
@@ -55,7 +75,7 @@ export const Navbar = () => {
               <input
                 type="text"
                 className="form-control nav-search-input"
-                placeholder="Search Kanchipuram Sarees, 1-Gram Gold Jewellery..."
+                placeholder="Search Temple Harams, Kundan Jhumkas, 1-Gram Gold Jewellery..."
                 value={headerSearchInput}
                 onChange={(e) => setHeaderSearchInput(e.target.value)}
               />
@@ -103,7 +123,7 @@ export const Navbar = () => {
                 <input
                   type="text"
                   className="form-control nav-search-input"
-                  placeholder="Search sarees & jewellery..."
+                  placeholder="Search 1-gram gold jewellery..."
                   value={headerSearchInput}
                   onChange={(e) => setHeaderSearchInput(e.target.value)}
                 />
@@ -126,7 +146,7 @@ export const Navbar = () => {
                 <Link to="/about" className="nav-link" onClick={() => setIsMobileMenuOpen(false)}>Our Story</Link>
               </li>
               <li className={`nav-item ${isActive('/contact')}`}>
-                <Link to="/contact" className="nav-link" onClick={() => setIsMobileMenuOpen(false)}>Stores & Contact</Link>
+                <Link to="/contact" className="nav-link" onClick={() => setIsMobileMenuOpen(false)}>Stores &amp; Contact</Link>
               </li>
               <li className={`nav-item ${isActive('/login')}`}>
                 <Link to="/login" className="nav-link" onClick={() => setIsMobileMenuOpen(false)}>My Account</Link>
@@ -142,7 +162,7 @@ export const Navbar = () => {
           <input
             type="text"
             className="form-control"
-            placeholder="Search harams, jhumkas, gold chains, sarees..."
+            placeholder="Search harams, jhumkas, gold chains, chokers..."
             value={headerSearchInput}
             onChange={(e) => setHeaderSearchInput(e.target.value)}
             style={{ borderRadius: '20px 0 0 20px', fontSize: '13px', border: '1px solid rgba(212,175,55,0.5)', background: '#ffffff', color: '#111', height: '38px', paddingLeft: '14px' }}

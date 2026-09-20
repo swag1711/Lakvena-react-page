@@ -8153,6 +8153,7 @@ h1, h2, h3, h4, h5,
     background: rgba(10, 4, 4, 0.97) !important;
     backdrop-filter: blur(15px);
     -webkit-backdrop-filter: blur(15px);
+    border-top: 2.5px solid #FFD700 !important;
     border-bottom: 2px solid #D4AF37 !important;
     -webkit-box-shadow: 0 4px 20px rgba(0, 0, 0, 0.6);
     box-shadow: 0 4px 20px rgba(0, 0, 0, 0.6); }
@@ -12339,42 +12340,64 @@ h1, h2, h3, h4, h5, .heading-section h2 {
 }
 
 .btn-card-action {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  height: 36px;
-  padding: 0 14px;
-  font-size: 12px;
-  font-weight: 700;
-  border-radius: 20px;
-  text-transform: uppercase;
-  letter-spacing: 0.5px;
-  transition: all 0.25s ease;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  height: 36px !important;
+  line-height: 36px !important;
+  padding: 0 14px !important;
+  font-size: 12px !important;
+  font-weight: 700 !important;
+  border-radius: 20px !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.5px !important;
+  transition: all 0.25s ease !important;
   text-decoration: none !important;
+  box-sizing: border-box !important;
 }
 
 .btn-card-details {
-  background: #FFFFFF;
-  color: #7A0016 !important;
-  border: 1px solid #D4AF37;
+  background: #0B6623 !important;
+  background: linear-gradient(135deg, #0B6623 0%, #064016 100%) !important;
+  color: #FFFFFF !important;
+  border: 1px solid #FFD700 !important;
+  box-shadow: 0 3px 10px rgba(11, 102, 35, 0.3) !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+.btn-card-details *, .btn-card-details span {
+  color: #FFFFFF !important;
+  opacity: 1 !important;
+  visibility: visible !important;
 }
 
 .btn-card-details:hover {
-  background: #7A0016;
-  color: #FFFFFF !important;
-  border-color: #FFD700;
+  background: #064016 !important;
+  color: #FFD700 !important;
+  border-color: #FFD700 !important;
+  box-shadow: 0 5px 15px rgba(255, 215, 0, 0.4) !important;
+}
+
+.btn-card-details:hover *, .btn-card-details:hover span {
+  color: #FFD700 !important;
 }
 
 .btn-card-whatsapp {
-  background: linear-gradient(135deg, #25D366 0%, #1eb956 100%);
+  background: linear-gradient(135deg, #25D366 0%, #1eb956 100%) !important;
   color: #FFFFFF !important;
-  box-shadow: 0 2px 10px rgba(37, 211, 102, 0.3);
+  box-shadow: 0 2px 10px rgba(37, 211, 102, 0.3) !important;
+  border: none !important;
+}
+
+.btn-card-whatsapp *, .btn-card-whatsapp span {
+  color: #FFFFFF !important;
 }
 
 .btn-card-whatsapp:hover {
-  background: linear-gradient(135deg, #1eb956 0%, #128C7E 100%);
+  background: linear-gradient(135deg, #1eb956 0%, #128C7E 100%) !important;
   color: #FFFFFF !important;
-  transform: scale(1.02);
+  transform: scale(1.02) !important;
 }
 
 /* 3. Luxury Buttons & Controls */
@@ -12943,7 +12966,9 @@ h1, h2, h3, h4, h5, .heading-section h2 {
   max-width: 100% !important;
   width: 100% !important;
   text-align: center !important;
-  display: inline-block !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
 }
 
 @media (max-width: 575.98px) {

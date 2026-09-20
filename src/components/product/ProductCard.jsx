@@ -22,6 +22,27 @@ export const ProductCard = ({ product }) => {
   const whatsappText = `Hello Lakvena Collections! 👋\n\nI am interested in inquiring about this item:\n\n✨ *${product.name}*\n🏷️ Category: ${product.category || '24ct Gold Finish'}\n\n🖼️ *Item Image:* ${fullImgUrl}\n🔗 *Product Page:* ${fullProdUrl}\n\nPlease share price, availability & delivery details. Thank you!`;
   const whatsappUrl = `https://api.whatsapp.com/send?phone=918500033085&text=${encodeURIComponent(whatsappText)}`;
 
+  const handleWhatsAppClick = () => {
+    if (typeof window !== 'undefined') {
+      if (typeof window.gtag === 'function') {
+        window.gtag('event', 'whatsapp_inquiry', {
+          event_category: 'WhatsApp Contact',
+          event_label: product.name,
+          product_name: product.name,
+          product_url: fullProdUrl,
+          category: product.categoryName || 'Jewellery'
+        });
+      } else if (window.dataLayer) {
+        window.dataLayer.push({
+          event: 'whatsapp_inquiry',
+          product_name: product.name,
+          product_url: fullProdUrl,
+          category: product.categoryName || 'Jewellery'
+        });
+      }
+    }
+  };
+
   return (
     <div className="col-6 col-sm-6 col-md-4 col-lg-3 mb-4 px-2 ftco-animate fadeInUp ftco-animated">
       <div 
@@ -70,7 +91,7 @@ export const ProductCard = ({ product }) => {
           <button
             onClick={handleQuickAdd}
             className={`btn btn-sm btn-quick-add position-absolute top-0 right-0 m-2 rounded-circle shadow-sm ${isAdded ? 'btn-success' : 'btn-light'}`}
-            style={{ zIndex: 3, width: '34px', height: '34px', padding: 0, display: 'flex', align-items: 'center', justify-content: 'center', border: '1px solid rgba(0,0,0,0.1)' }}
+            style={{ zIndex: 3, width: '34px', height: '34px', padding: 0, display: 'flex', alignItems: 'center', justifyContent: 'center', border: '1px solid rgba(0,0,0,0.1)' }}
             title={isAdded ? 'Added to Bag!' : 'Add to Shopping Bag'}
           >
             <span className={isAdded ? 'icon-check text-white' : 'icon-shopping_bag text-dark'} style={{ fontSize: '14px' }}></span>
@@ -103,7 +124,7 @@ export const ProductCard = ({ product }) => {
               <Link to={`/product/${product.id}`} className="btn btn-sm font-weight-bold py-1 px-2 rounded-pill text-white text-truncate text-center" style={{ backgroundColor: '#5E0011', borderColor: '#5E0011', fontSize: '11px', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis', textAlign: 'center' }}>
                 View Details
               </Link>
-              <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="btn btn-sm btn-success font-weight-bold py-1 px-2 rounded-pill text-white text-truncate text-center" style={{ backgroundColor: '#25D366', borderColor: '#25D366', fontSize: '11px', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis', textAlign: 'center' }}>
+              <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" onClick={handleWhatsAppClick} className="btn btn-sm btn-success font-weight-bold py-1 px-2 rounded-pill text-white text-truncate text-center" style={{ backgroundColor: '#25D366', borderColor: '#25D366', fontSize: '11px', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis', textAlign: 'center' }}>
                 <span className="icon-phone mr-1"></span> WhatsApp Chat
               </a>
             </div>

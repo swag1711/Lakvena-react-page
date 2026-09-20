@@ -15,6 +15,7 @@ import { CartPage } from './pages/CartPage';
 import { CheckoutPage } from './pages/CheckoutPage';
 import { ContactPage } from './pages/ContactPage';
 import { LoginPage } from './pages/LoginPage';
+import { CrmPage } from './pages/CrmPage';
 
 export function App() {
   return (
@@ -30,11 +31,14 @@ export function App() {
                 <Route path="/" element={<HomePage />} />
                 <Route path="/shop" element={<ShopPage />} />
                 <Route path="/product/:id" element={<ProductSinglePage />} />
+                <Route path="/product-single.html" element={<ProductSinglePage />} />
+                <Route path="/product-single" element={<ProductSinglePage />} />
                 <Route path="/about" element={<AboutPage />} />
                 <Route path="/cart" element={<CartPage />} />
                 <Route path="/checkout" element={<CheckoutPage />} />
                 <Route path="/contact" element={<ContactPage />} />
                 <Route path="/login" element={<LoginPage />} />
+                <Route path="/crm" element={<CrmPage />} />
               </Routes>
             </main>
 

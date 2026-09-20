@@ -1,12 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <title>Lakvena Collections - 1 Gram Gold Jewellery | Elegance Woven with Tradition</title>
+    <title>Lakvena Collections | 1 Gram Gold Jewellery Online</title>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="Lakvena Collections - 1 Gram Gold Jewellery. Elegance Woven with Tradition. Discover handcrafted 1-gram gold jewellery and temple haram collections.">
+    <link rel="canonical" href="https://www.lakvena.com/product-single">
+    <meta name="description" content="Discover elegant 1 gram gold jewellery, Kemp jewellery, temple jewellery, chokers, harams and earrings at Lakvena Collections.">
     <meta name="keywords" content="Lakvena Ruby & Emerald Kundan Antique Jhumkas details, 1-gram gold necklace specs, Lakvena product view, 1-gram gold temple jewellery online, 1-gram gold price">
     <meta name="author" content="Lakvena Collections">
     <meta name="robots" content="index, follow">
@@ -254,7 +255,7 @@
 								<button id="btnSingleAddToCart" type="button" class="btn btn-pattern-action btn-pattern-bag mr-0 mr-sm-3 mb-3 mb-sm-0 flex-fill" style="color: #ffffff !important; opacity: 1 !important; visibility: visible !important;">
 									<span class="icon-shopping_cart mr-2" style="font-size: 18px; color: #ffffff !important; opacity: 1 !important; visibility: visible !important;"></span> <span style="color: #ffffff !important; opacity: 1 !important; visibility: visible !important; font-weight: 800; font-size: 16px;">Add to Shopping Bag</span>
 								</button>
-								<a id="singleProductWhatsApp" href="https://api.whatsapp.com/send?phone=918500033085&amp;text=Hello%20Lakvena%20Collections!%20I%20am%20interested%20in%20your%20jewellery." target="_blank" class="btn btn-pattern-action btn-pattern-wa flex-fill" style="color: #ffffff !important; opacity: 1 !important; visibility: visible !important;">
+								<a id="singleProductWhatsApp" href="https://api.whatsapp.com/send?phone=918500033085&amp;text=Hello%20Lakvena%20Collections!%20I%20am%20interested%20in%20your%20jewellery." target="_blank" onclick="if(typeof gtag==='function'){gtag('event','whatsapp_inquiry',{event_category:'WhatsApp Contact',event_label:document.getElementById('singleProductTitle')?.innerText||'Product',product_name:document.getElementById('singleProductTitle')?.innerText||'Product',product_url:window.location.href});}" class="btn btn-pattern-action btn-pattern-wa flex-fill" style="color: #ffffff !important; opacity: 1 !important; visibility: visible !important;">
 									<span class="ion-logo-whatsapp mr-2" style="font-size: 18px; color: #ffffff !important; opacity: 1 !important; visibility: visible !important;"></span> <span style="color: #ffffff !important; opacity: 1 !important; visibility: visible !important; font-weight: 800; font-size: 16px;">Order on WhatsApp</span>
 								</a>
 							</div>
@@ -361,21 +362,7 @@
             </div>
         </div>
 
-        <!-- Row 1: VIP Luxury Circle Subscription -->
-        <div class="footer-vip-newsletter">
-            <div class="row align-items-center">
-                <div class="col-lg-6 mb-3 mb-lg-0">
-                    <h4 class="footer-vip-title">Join the Lakvena Luxury Circle</h4>
-                    <p class="footer-vip-desc">Receive private invitations to new exclusive 1-gram gold releases, festive pre-launches &amp; temple jewellery showcases.</p>
-                </div>
-                <div class="col-lg-6">
-                    <form action="#" class="subscribe-form d-flex align-items-center">
-                        <input type="email" class="vip-email-input mr-2" placeholder="Enter your email address..." required>
-                        <button type="submit" class="vip-submit-btn">SUBSCRIBE <i class="icon-paper-plane ml-1"></i></button>
-                    </form>
-                </div>
-            </div>
-        </div>
+        <!-- Row 2: 4-Column Main Footer Links -->
 
         <!-- Row 2: 4-Column Main Footer Links -->
         <div class="row mb-5">
@@ -1114,8 +1101,10 @@
       }
     };
 
-    if (id && realProducts[id]) {
-      var prod = realProducts[id];
+    var prodKey = (id && realProducts[id]) ? id : (id && realProducts[parseInt(id, 10)]) ? parseInt(id, 10).toString() : '1';
+    var prod = realProducts[prodKey] || realProducts['1'];
+
+    if (prod) {
       window.activeSingleProduct = prod;
       var titleEl = document.getElementById('singleProductTitle');
       var priceEl = document.getElementById('singleProductPrice');

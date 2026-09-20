@@ -31,8 +31,8 @@ export const SearchModal = () => {
             <div className="input-group mb-4">
               <input
                 type="text"
-                className="form-control form-control-lg"
-                placeholder="Search Kanchipuram sarees, jewellery, organza..."
+                className="form-control form-control-lg border-left-0"
+                placeholder="Search temple harams, kundan jhumkas, chokers..."
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 autoFocus
@@ -57,7 +57,7 @@ export const SearchModal = () => {
                   </Link>
                 ))
               ) : searchQuery.trim() ? (
-                <div className="text-center text-muted py-4">No matching sarees or jewellery found.</div>
+                <div className="text-center text-muted py-4">No matching 1-gram gold jewellery found.</div>
               ) : (
                 <div className="text-center text-muted py-4">Type a search term above to discover products.</div>
               )}
