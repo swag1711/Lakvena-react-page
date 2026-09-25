@@ -33,7 +33,26 @@
     { id: 23, title: 'Lakvena Temple Lakshmi Coin Antique Gold Bangles Pair', category: 'Temple Gold Set', price: '24ct Gold Finish', badge: 'Temple Collection', img: 'images/product-bangles-temple-lakshmi-coin-pair.jpg', tag: 'bangles temple lakshmi coin kada pair' },
     { id: 24, title: 'Lakvena Delicate Solitaire Floral & Oval Kundan Gold Choker Set', category: 'Kundan Set', price: '24ct Gold Finish', badge: 'New Arrival', img: 'images/product-set-delicate-floral-oval-kundan.jpg', tag: 'choker set oval solitaire kundan floral' },
     { id: 25, title: 'Lakvena Midnight Edition Peacock Multi-Tier Spiral Jhumka Earrings', category: 'Peacock Jhumka', price: '24ct Gold Finish', badge: 'Midnight Edition', img: 'images/product-jhumka-peacock-spiral-black.jpg', tag: 'jhumka peacock spiral midnight black' },
-    { id: 26, title: 'Lakvena Midnight Edition Rose Pink Crystal Teardrop Gold Choker Set', category: 'Kundan Set', price: '24ct Gold Finish', badge: 'Midnight Edition', img: 'images/product-set-rose-pink-crystal-teardrop.jpg', tag: 'choker set rose pink crystal teardrop midnight black' }
+    { id: 26, title: 'Lakvena Midnight Edition Rose Pink Crystal Teardrop Gold Choker Set', category: 'Kundan Set', price: '24ct Gold Finish', badge: 'Midnight Edition', img: 'images/product-set-rose-pink-crystal-teardrop.jpg', tag: 'choker set rose pink crystal teardrop midnight black' },
+    { id: 74, title: 'Lakvena Antique Goddess Lakshmi Temple Long Jhumkas', category: 'Antique Jhumka', price: '24ct Gold Finish', badge: 'Temple Special', img: 'images/product-jhumka-lakshmi-emerald-ruby-antique.jpg', tag: 'jhumka lakshmi antique temple coin emerald ruby' },
+    { id: 75, title: 'Lakvena Floral Leaf Vine Ear Cuff with Pearl Drop', category: 'Ear Cuffs', price: '24ct Gold Finish', badge: 'New Arrival', img: 'images/product-earcuff-ruby-emerald-vine-pearl.jpg', tag: 'ear cuff vanki vine ruby emerald pearl leaf' },
+    { id: 76, title: 'Lakvena Floral Crescent Ruby Kemp Chandbali Earrings', category: 'Chandbali', price: '24ct Gold Finish', badge: 'Trending', img: 'images/product-chandbali-ruby-kemp-pearl-cluster.jpg', tag: 'chandbali ruby kemp floral crescent pearl' },
+    { id: 77, title: 'Lakvena Royal Emerald & Ruby Halo Chandbali Earrings', category: 'Chandbali', price: '24ct Gold Finish', badge: 'Royal Bridal', img: 'images/product-chandbali-emerald-ruby-flower-pearl.jpg', tag: 'chandbali emerald ruby halo floral pearl' },
+    { id: 78, title: 'Lakvena Royal Peacock Crescent Chandbali with Triple Jhumka Drops', category: 'Peacock Chandbali', price: '24ct Gold Finish', badge: 'Exclusive', img: 'images/product-chandbali-peacock-triple-jhumka-ruby.jpg', tag: 'chandbali peacock triple jhumka ruby emerald pearl' },
+    { id: 79, title: 'Lakvena Royal Crescent Peacock Chandbali Jhumka Earrings', category: 'Peacock Chandbali', price: '24ct Gold Finish', badge: 'New Arrival', img: 'images/product-chandbali-peacock-crescent-jhumka.jpg', tag: 'chandbali peacock crescent jhumka emerald ruby cz pearl' },
+    { id: 80, title: 'Lakvena Solitaire Emerald-Cut CZ Cage Jhumka Earrings', category: 'Solitaire Jhumka', price: '24ct Gold Finish', badge: 'Trending', img: 'images/product-jhumka-solitaire-emerald-cut-cz-cage.jpg', tag: 'jhumka solitaire emerald cut cz cage gold pearl' },
+    { id: 81, title: 'Lakvena Sunburst Ruby & Emerald Square Floral Mesh Chain Necklace Set', category: 'Kundan Set', price: '24ct Gold Finish', badge: 'Royal Bridal', img: 'images/product-set-ruby-emerald-square-floral-mesh.jpg', tag: 'necklace set sunburst ruby emerald square floral mesh chain' },
+    { id: 82, title: 'Lakvena Cute Trendy Non-Piercing CZ Stone Nose Pin', category: 'Nose Pin', price: '₹26 Offer', badge: '₹26 Offer', img: 'images/product-nosepin-trendy-cz-stone-presson-set.jpg', tag: 'nose pin nose ring non piercing cz ruby emerald 26 offer everyday' },
+    { id: 83, title: 'Lakvena Temple Sri Ram Parivar Antique Gold Chain Pendant Set', category: 'Temple Gold Set', price: '24ct Gold Finish', badge: 'Temple Gold', img: 'images/product-pendant-ram-parivar-temple-gold-chain.jpg', tag: 'pendant necklace ram parivar temple gold chain ruby emerald pearl' },
+    { id: 84, title: 'Lakvena Grand Chandelier Crescent Ruby & Emerald Chandbali Earrings', category: 'Chandbali', price: '24ct Gold Finish', badge: 'Royal Bridal', img: 'images/product-chandbali-grand-chandelier-ruby-cz.jpg', tag: 'chandbali grand chandelier ruby emerald kemp cz pave floral' },
+    { id: 85, title: 'Lakvena Royal Pink Teardrop Crystal 3-Tier Cage Jhumka Earrings', category: 'Tiered Jhumka', price: '24ct Gold Finish', badge: 'New Arrival', img: 'images/product-jhumka-pink-crystal-teardrop-cage.jpg', tag: 'jhumka pink crystal teardrop cage multitier pave pearl' },
+    { id: 86, title: 'Lakvena Multi-Strand Pearl Chain Hanging Kemp & Enamel Gold Jhumkas', category: 'French Hook Jhumka', price: '24ct Gold Finish', badge: 'Exclusive', img: 'images/product-jhumka-pearl-chain-hanging-kemp-hook.jpg', tag: 'jhumka pearl chain hanging hook emerald ruby kemp enamel' },
+    { id: 87, title: 'Lakvena Royal Elephant Motif CZ & Emerald Multi-Tier Jhumka Earrings', category: 'Elephant Jhumka', price: '24ct Gold Finish', badge: 'Exclusive', img: 'images/product-jhumka-royal-elephant-cz-emerald-multitier.jpg', tag: 'jhumka elephant motif cz emerald multitier royal pearl' },
+    { id: 88, title: 'Lakvena Antique Temple Goddess Lakshmi Coin & Ruby Necklace Set', category: 'Temple Gold Set', price: '24ct Gold Finish', badge: 'Temple Gold', img: 'images/product-set-antique-temple-lakshmi-coin-ruby.jpg', tag: 'necklace set temple lakshmi coin ruby kemp antique gold' },
+    { id: 89, title: 'Lakvena Goddess Lakshmi Medallion Triple Chain Necklace Set', category: 'Kundan Set', price: '24ct Gold Finish', badge: 'Royal Bridal', img: 'images/product-set-lakshmi-medallion-triple-chain-chandbali.jpg', tag: 'necklace set lakshmi medallion triple chain cz ruby emerald chandbali' },
+    { id: 90, title: 'Lakvena French Hook Pearl String Emerald & Ruby Jhumka Earrings', category: 'French Hook Jhumka', price: '24ct Gold Finish', badge: 'New Arrival', img: 'images/product-jhumka-pearl-string-emerald-ruby-cabochon.jpg', tag: 'jhumka french hook pearl string emerald ruby cabochon' },
+    { id: 91, title: 'Lakvena Peacock Feather S-Stud Ruby Lattice Multi-Tier Jhumka Earrings', category: 'Peacock Jhumka', price: '24ct Gold Finish', badge: 'Trending', img: 'images/product-jhumka-peacock-feather-ruby-lattice-multitier.jpg', tag: 'jhumka peacock feather s stud ruby lattice multitier pearl' },
+    { id: 92, title: 'Lakvena Premium Pearl Cluster String Ruby & Emerald Kemp Jhumki Earrings', category: 'French Hook Jhumka', price: '24ct Gold Finish', badge: 'Bestseller', img: 'images/product-jhumki-premium-pearl-string-ruby-emerald.jpg', tag: 'jhumka jhumki premium pearl string ruby emerald kemp 1 gram gold' }
   ];
 
   // 1. Inject Inline Search Dropdown into Header Navbar
@@ -132,13 +151,337 @@
     }, 2800);
   };
 
-  // 5. Toast Feedback on WhatsApp Inquiry
-  $(document).on('click', '.btn-card-whatsapp', function () {
-    window.showLakvenaToast('Opening Official WhatsApp Inquiry for this item...');
+  // 5. Automatic Full Product Link & Image WhatsApp Message Generator
+  function formatProductWhatsAppLink(element) {
+    var $btn = $(element);
+    var $card = $btn.closest('.product, .shop-item-card, .product-item, .col-md-4, .col-lg-3, .col-6');
+    if (!$card.length) return;
+
+    var card = $card[0];
+    var singleLink = card.querySelector('a[href*="product-single.html"]');
+    var prodUrl = singleLink ? singleLink.href : window.location.href;
+
+    var imgEl = card.querySelector('img');
+    var imgUrl = imgEl ? imgEl.src : '';
+
+    var titleEl = card.querySelector('h3, .product-title, .title');
+    var titleText = titleEl ? titleEl.innerText.replace(/\s+/g, ' ').trim() : (imgEl && imgEl.alt ? imgEl.alt.trim() : 'Lakvena Gold Jewellery');
+
+    var finishEl = card.querySelector('.price-badge, .price');
+    var finishText = finishEl ? finishEl.innerText.trim() : '24ct Gold Finish';
+
+    var waMessage = "Hello Lakvena Collections! 👋\n\n" +
+      "I am interested in inquiring about this item:\n\n" +
+      "✨ *" + titleText + "*\n" +
+      "🏷️ Finish: " + finishText + "\n\n" +
+      (imgUrl ? "🖼️ *Item Image:* " + imgUrl + "\n" : "") +
+      (prodUrl ? "🔗 *Product Page:* " + prodUrl + "\n\n" : "\n") +
+      "Please provide pricing, availability & delivery details. Thank you!";
+
+    $btn.attr('href', "https://api.whatsapp.com/send?phone=918500033085&text=" + encodeURIComponent(waMessage));
+    $btn.attr('target', '_blank');
+  }
+
+  function updateAllProductCardWhatsAppLinks() {
+    $('.btn-card-whatsapp, .buy-now').each(function () {
+      formatProductWhatsAppLink(this);
+    });
+  }
+
+  $(document).on('click mouseenter', '.btn-card-whatsapp, .buy-now', function () {
+    formatProductWhatsAppLink(this);
+    if (this.classList.contains('btn-card-whatsapp')) {
+      window.showLakvenaToast('Opening Official WhatsApp Inquiry for this item...');
+    }
   });
 
-  // 6. Mobile Navbar Auto-Collapse Manager
+  // 6. Share Product Engine & Modal Manager
+  function ensureShareModal() {
+    if ($('#lakvenaShareModal').length === 0) {
+      $('body').append(`
+        <div id="lakvenaShareModal">
+          <div class="share-modal-overlay"></div>
+          <div class="share-modal-content">
+            <button type="button" class="share-modal-close" id="closeShareModalBtn" aria-label="Close modal">&times;</button>
+            
+            <div class="text-center mb-3">
+              <h4 style="font-family:'Cinzel', serif; color:#FFD700; font-weight:700; font-size:20px; margin-bottom:4px;">
+                <span class="ion-md-share mr-2" style="color:#FFD700;"></span> Share Jewellery Piece
+              </h4>
+              <p style="color:#d1b696; font-size:12.5px; margin:0;">Share 1-gram gold jewellery with friends & family</p>
+            </div>
+
+            <div class="d-flex align-items-center mb-4 p-3" style="background: rgba(255,255,255,0.05); border-radius: 14px; border: 1px solid rgba(212,175,55,0.3);">
+              <img id="shareModalImg" src="" alt="Product" class="share-product-preview-img mr-3" style="width: 65px; height: 65px; object-fit: cover; border-radius: 10px; border: 1px solid #D4AF37;">
+              <div style="flex: 1; overflow: hidden; text-align: left;">
+                <div id="shareModalTitle" class="font-weight-bold text-truncate" style="color: #FFD700; font-size: 15px; line-height: 1.3;">Lakvena Jewellery</div>
+                <div id="shareModalBadge" class="badge-gold-custom mt-1" style="display: inline-block;">24ct Gold Finish</div>
+              </div>
+            </div>
+
+            <div class="share-options-list">
+              <a id="shareOptionWA" href="#" target="_blank" class="share-option-btn">
+                <span class="ion-logo-whatsapp text-success" style="font-size: 22px; width: 24px;"></span>
+                <span>Share via WhatsApp</span>
+              </a>
+              <button id="shareOptionCopy" type="button" class="share-option-btn">
+                <span class="ion-md-copy text-warning" style="font-size: 20px; width: 24px;"></span>
+                <span>Copy Direct Link & Details</span>
+              </button>
+              <button id="shareOptionNative" type="button" class="share-option-btn" style="display: none;">
+                <span class="ion-md-share text-info" style="font-size: 20px; width: 24px;"></span>
+                <span>Share via Phone Apps...</span>
+              </button>
+              <a id="shareOptionFB" href="#" target="_blank" class="share-option-btn">
+                <span class="ion-logo-facebook" style="color: #1877F2; font-size: 20px; width: 24px;"></span>
+                <span>Share on Facebook</span>
+              </a>
+              <a id="shareOptionTW" href="#" target="_blank" class="share-option-btn">
+                <span class="ion-logo-twitter" style="color: #1DA1F2; font-size: 20px; width: 24px;"></span>
+                <span>Share on X (Twitter)</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      `);
+    }
+  }
+
+  function copyTextToClipboard(text) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      return navigator.clipboard.writeText(text);
+    } else {
+      var textarea = document.createElement('textarea');
+      textarea.value = text;
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.focus();
+      textarea.select();
+      var successful = false;
+      try {
+        successful = document.execCommand('copy');
+      } catch (err) {}
+      document.body.removeChild(textarea);
+      return successful ? Promise.resolve() : Promise.reject();
+    }
+  }
+
+  var activeShareUrl = '';
+
+  function resolvePublicUrl(rawUrl) {
+    var u = rawUrl || window.location.href;
+    if (!u || u.indexOf('javascript:') !== -1 || u === '#') {
+      u = window.location.href;
+    }
+
+    var absUrl = u;
+    try {
+      absUrl = new URL(u, window.location.href).href;
+    } catch (e) {
+      absUrl = window.location.href;
+    }
+
+    if (absUrl.indexOf('localhost') !== -1 || absUrl.indexOf('127.0.0.1') !== -1 || absUrl.indexOf('file:') === 0) {
+      var pathname = window.location.pathname;
+      var search = window.location.search;
+
+      if (u.indexOf('product-single.html') !== -1) {
+        var match = u.match(/product-single\.html(\?[^#]*)?/);
+        if (match) {
+          pathname = '/product-single.html';
+          search = match[1] || '';
+        }
+      }
+      return 'https://www.lakvena.com' + pathname + search;
+    }
+
+    return absUrl;
+  }
+
+  function resolvePublicImageUrl(rawImgUrl) {
+    if (!rawImgUrl) return '';
+    var img = rawImgUrl;
+    var imgMatch = img.match(/(images\/[^\?#]+)/);
+    if (imgMatch) {
+      return 'https://www.lakvena.com/' + imgMatch[1];
+    }
+    if (img.indexOf('http') === 0 && img.indexOf('localhost') === -1 && img.indexOf('127.0.0.1') === -1 && img.indexOf('file:') !== 0) {
+      return img;
+    }
+    var cleanPath = img.replace(/^file:\/\/\//, '').replace(/^.*[\/\\]images[\/\\]/, 'images/').replace(/^[\/\\]+/, '');
+    return 'https://www.lakvena.com/' + cleanPath;
+  }
+
+  var activeShareUrl = '';
+  var activeShareText = '';
+  var currentShareData = null;
+
+  function openShareModal(data) {
+    ensureShareModal();
+    currentShareData = data;
+
+    activeShareUrl = resolvePublicUrl(data.url);
+    var publicImgUrl = resolvePublicImageUrl(data.img);
+
+    $('#shareModalTitle').text(data.title || 'Lakvena Jewellery');
+    $('#shareModalImg').attr('src', data.img || 'images/L3.png');
+    $('#shareModalBadge').text(data.badge || '24ct Gold Finish');
+
+    activeShareText = "Check out *" + (data.title || 'Lakvena Jewellery') + "* from Lakvena Collections! ✨\n\n" +
+      (publicImgUrl ? "🖼️ Item Image: " + publicImgUrl + "\n" : "") +
+      "🔗 Product Page: " + activeShareUrl;
+
+    $('#shareOptionWA').attr('href', 'https://wa.me/?text=' + encodeURIComponent(activeShareText));
+    $('#shareOptionFB').attr('href', 'https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(activeShareUrl));
+    $('#shareOptionTW').attr('href', 'https://twitter.com/intent/tweet?url=' + encodeURIComponent(activeShareUrl) + '&text=' + encodeURIComponent('Check out *' + (data.title || 'this jewellery') + '* from Lakvena Collections! ' + (publicImgUrl ? publicImgUrl : '')));
+
+    if (navigator.share && typeof navigator.share === 'function') {
+      $('#shareOptionNative').show();
+    } else {
+      $('#shareOptionNative').hide();
+    }
+
+    $('#lakvenaShareModal').addClass('active');
+  }
+
+  $(document).on('click', '#closeShareModalBtn, #lakvenaShareModal .share-modal-overlay', function () {
+    $('#lakvenaShareModal').removeClass('active');
+  });
+
+  $(document).on('click', '#shareOptionNative', function (e) {
+    e.preventDefault();
+    if (currentShareData && navigator.share) {
+      var publicUrl = resolvePublicUrl(currentShareData.url);
+      var publicImgUrl = resolvePublicImageUrl(currentShareData.img);
+      var shareText = "Hello! 👋 Check out this magnificent jewellery piece from Lakvena Collections:\n\n" +
+        "✨ *" + (currentShareData.title || 'Lakvena Jewellery') + "*\n" +
+        (publicImgUrl ? "🖼️ Item Image: " + publicImgUrl + "\n" : "");
+
+      navigator.share({
+        title: currentShareData.title || 'Lakvena Collections',
+        text: shareText,
+        url: publicUrl
+      }).then(function () {
+        if (window.showLakvenaToast) window.showLakvenaToast('Jewellery shared successfully!');
+        $('#lakvenaShareModal').removeClass('active');
+      }).catch(function () {});
+    }
+  });
+
+  function triggerShareProduct(data) {
+    openShareModal(data);
+  }
+
+  function injectShareButtonToProductCards() {
+    $('.product').each(function () {
+      var $card = $(this);
+      
+      // Inject top-right quick floating share button on image overlay if not present
+      var $imgProd = $card.find('.img-prod');
+      if ($imgProd.length && $imgProd.find('.btn-product-share-icon').length === 0) {
+        $imgProd.append('<button type="button" class="btn-product-share-icon" title="Share Jewellery Piece"><span class="ion-md-share"></span></button>');
+      }
+
+      // Inject action button inside .product-card-actions if present
+      var $actions = $card.find('.product-card-actions');
+      if ($actions.length && $actions.find('.btn-card-share').length === 0) {
+        $actions.append(`
+          <button type="button" class="btn-card-action btn-card-share">
+            <span class="ion-md-share mr-1"></span> Share
+          </button>
+        `);
+      }
+    });
+  }
+
+  function getProductDataFromCard(cardEl) {
+    var $card = $(cardEl).closest('.product, .shop-item-card, .product-item, .col-md-4, .col-lg-3, .col-6');
+    if (!$card.length) {
+      var mainImgEl = document.querySelector('#mainProductImg, .product-carousel .item img, .img-prod img');
+      return {
+        title: document.getElementById('singleProductTitle')?.innerText || document.title || 'Lakvena Jewellery',
+        url: window.location.href,
+        img: mainImgEl ? mainImgEl.src : '',
+        badge: '24ct Gold Finish'
+      };
+    }
+
+    var card = $card[0];
+    var singleLink = card.querySelector('a[href*="product-single.html"]');
+    var prodUrl = singleLink ? singleLink.href : window.location.href;
+    if (!prodUrl || prodUrl.indexOf('javascript:') !== -1) {
+      prodUrl = window.location.href;
+    }
+
+    var imgEl = card.querySelector('img');
+    var imgUrl = imgEl ? imgEl.src : '';
+
+    var titleEl = card.querySelector('h3, .product-title, .title');
+    var titleText = titleEl ? titleEl.innerText.replace(/\s+/g, ' ').trim() : (imgEl && imgEl.alt ? imgEl.alt.trim() : 'Lakvena Gold Jewellery');
+
+    var finishEl = card.querySelector('.price-badge, .price');
+    var finishText = finishEl ? finishEl.innerText.trim() : '24ct Gold Finish';
+
+    return {
+      title: titleText,
+      url: prodUrl,
+      img: imgUrl,
+      badge: finishText
+    };
+  }
+
+  $(document).on('click', '.img-prod', function (e) {
+    if ($(e.target).closest('.btn-card-share, .btn-product-share-icon').length) {
+      e.preventDefault();
+      e.stopPropagation();
+      if (e.stopImmediatePropagation) e.stopImmediatePropagation();
+      return false;
+    }
+  });
+
+  $(document).on('click', '.btn-card-share, .btn-product-share-icon', function (e) {
+    e.preventDefault();
+    e.stopPropagation();
+    if (e.stopImmediatePropagation) e.stopImmediatePropagation();
+    var data = getProductDataFromCard(this);
+    triggerShareProduct(data);
+    return false;
+  });
+
+  $(document).on('click', '#btnSingleShareProduct', function (e) {
+    e.preventDefault();
+    e.stopPropagation();
+    var mainImgEl = document.querySelector('#mainProductImg') || document.querySelector('.product-carousel .item img') || document.querySelector('.img-prod img');
+    var data = {
+      title: document.getElementById('singleProductTitle')?.innerText.trim() || 'Lakvena Jewellery',
+      url: window.location.href,
+      img: mainImgEl ? mainImgEl.src : '',
+      badge: document.getElementById('singleProductPrice')?.innerText.trim() || '24ct Gold Finish'
+    };
+    triggerShareProduct(data);
+    return false;
+  });
+
+  $(document).on('click', '#shareOptionCopy', function (e) {
+    e.preventDefault();
+    e.stopPropagation();
+    if (activeShareText || activeShareUrl) {
+      var copyPayload = activeShareText || activeShareUrl;
+      copyTextToClipboard(copyPayload).then(function () {
+        if (window.showLakvenaToast) window.showLakvenaToast('Product details & image link copied!');
+        $('#lakvenaShareModal').removeClass('active');
+      }).catch(function () {
+        if (window.showLakvenaToast) window.showLakvenaToast('Link: ' + activeShareUrl);
+      });
+    }
+    return false;
+  });
+
+  // 7. Mobile Navbar Auto-Collapse Manager & Auto WhatsApp Link Formatter
   $(function () {
+    injectShareButtonToProductCards();
+    updateAllProductCardWhatsAppLinks();
     $(document).on('click', '#ftco-nav a', function () {
       if ($(window).width() < 992) {
         var $ftcoNav = $('#ftco-nav');
@@ -183,7 +526,7 @@
     });
   });
 
-  // 7. Interactive 3D Card Parallax Mouse Tilt Engine
+  // 8. Interactive 3D Card Parallax Mouse Tilt Engine
   $(document).on('mousemove', '.product, .category-card', function (e) {
     if ($(window).width() < 768) return;
     var $card = $(this);

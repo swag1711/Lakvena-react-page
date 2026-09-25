@@ -8307,32 +8307,32 @@ h1, h2, h3, h4, h5,
 
 @-webkit-keyframes wheel-up-down {
   100% {
-    margin-top: 2px;
+    -webkit-transform: translateY(0);
     opacity: 1; }
   30% {
     opacity: 1; }
   0% {
-    margin-top: 20px;
+    -webkit-transform: translateY(18px);
     opacity: 0; } }
 
 @-moz-keyframes wheel-up-down {
   100% {
-    margin-top: 2px;
+    transform: translateY(0);
     opacity: 1; }
   30% {
     opacity: 1; }
   0% {
-    margin-top: 20px;
+    transform: translateY(18px);
     opacity: 0; } }
 
 @keyframes wheel-up-down {
   100% {
-    margin-top: 2px;
+    transform: translateY(0);
     opacity: 1; }
   30% {
     opacity: 1; }
   0% {
-    margin-top: 20px;
+    transform: translateY(18px);
     opacity: 0; } }
 
 .owl-carousel {
@@ -9612,25 +9612,25 @@ textarea.form-control {
 
 @-webkit-keyframes pulse {
   0% {
-    -webkit-box-shadow: 0 0 0 0 rgba(255, 164, 92, 0.4); }
+    -webkit-transform: scale(0.95);
+    opacity: 0.8; }
   70% {
-    -webkit-box-shadow: 0 0 0 30px rgba(255, 164, 92, 0); }
+    -webkit-transform: scale(1.12);
+    opacity: 1; }
   100% {
-    -webkit-box-shadow: 0 0 0 0 rgba(255, 164, 92, 0); } }
+    -webkit-transform: scale(0.95);
+    opacity: 0.8; } }
 
 @keyframes pulse {
   0% {
-    -moz-box-shadow: 0 0 0 0 rgba(255, 164, 92, 0.4);
-    -webkit-box-shadow: 0 0 0 0 rgba(255, 164, 92, 0.4);
-    box-shadow: 0 0 0 0 rgba(255, 164, 92, 0.4); }
+    transform: scale(0.95);
+    opacity: 0.8; }
   70% {
-    -moz-box-shadow: 0 0 0 30px rgba(255, 164, 92, 0);
-    -webkit-box-shadow: 0 0 0 30px rgba(255, 164, 92, 0);
-    box-shadow: 0 0 0 30px rgba(255, 164, 92, 0); }
+    transform: scale(1.12);
+    opacity: 1; }
   100% {
-    -moz-box-shadow: 0 0 0 0 rgba(255, 164, 92, 0);
-    -webkit-box-shadow: 0 0 0 0 rgba(255, 164, 92, 0);
-    box-shadow: 0 0 0 0 rgba(255, 164, 92, 0); } }
+    transform: scale(0.95);
+    opacity: 0.8; } }
 
 .heading-section {
   position: relative; }
@@ -13089,3 +13089,159 @@ h1, h2, h3, h4, h5, .heading-section h2 {
   transform: translateY(-8px) scale(1.02) !important;
   box-shadow: 0 18px 36px rgba(0, 0, 0, 0.12), 0 4px 15px rgba(255, 215, 0, 0.25) !important;
 }
+
+/* Luxury Product Share Buttons & Modal */
+.btn-card-share {
+  background: linear-gradient(135deg, #7A0016 0%, #A3001E 100%) !important;
+  color: #FFD700 !important;
+  box-shadow: 0 3px 8px rgba(122, 0, 22, 0.3);
+  border: 1px solid rgba(255, 215, 0, 0.4) !important;
+  outline: none !important;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-card-share:hover {
+  background: linear-gradient(135deg, #A3001E 0%, #C40026 100%) !important;
+  color: #ffffff !important;
+  box-shadow: 0 5px 14px rgba(255, 215, 0, 0.4);
+  transform: translateY(-1px);
+}
+
+.btn-product-share-icon {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: rgba(10, 4, 4, 0.85);
+  border: 1px solid #D4AF37;
+  color: #FFD700 !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  z-index: 10;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+  outline: none !important;
+  padding: 0 !important;
+}
+
+.btn-product-share-icon:hover {
+  background: #7A0016;
+  color: #ffffff !important;
+  transform: scale(1.15) rotate(10deg);
+  box-shadow: 0 6px 16px rgba(255, 215, 0, 0.5);
+}
+
+/* Luxury Lakvena Custom Share Modal Overlay */
+#lakvenaShareModal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(10, 4, 4, 0.88);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  z-index: 999999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+#lakvenaShareModal.active {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+#lakvenaShareModal .share-modal-content {
+  background: #0A0404;
+  border: 2px solid #D4AF37;
+  border-radius: 20px;
+  padding: 30px 24px 24px 24px;
+  width: 100%;
+  max-width: 440px;
+  position: relative;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.9), 0 0 30px rgba(255,215,0,0.15);
+  transform: scale(0.92);
+  transition: transform 0.3s ease;
+  color: #ffffff;
+}
+
+#lakvenaShareModal.active .share-modal-content {
+  transform: scale(1);
+}
+
+.share-modal-close {
+  position: absolute;
+  top: 15px;
+  right: 18px;
+  background: transparent;
+  border: 1px solid rgba(212, 175, 55, 0.4);
+  color: #FFD700;
+  font-size: 24px;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  line-height: 1;
+  transition: all 0.3s ease;
+  outline: none !important;
+}
+
+.share-modal-close:hover {
+  background: #7A0016;
+  color: #ffffff;
+  border-color: #FFD700;
+  transform: scale(1.1);
+}
+
+#lakvenaShareModal .share-option-btn {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(212, 175, 55, 0.3);
+  color: #ffffff;
+  padding: 12px 18px;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 12px;
+  width: 100%;
+  margin-bottom: 12px;
+  transition: all 0.3s ease;
+  text-decoration: none !important;
+  cursor: pointer;
+  outline: none !important;
+}
+
+#lakvenaShareModal .share-option-btn:hover {
+  background: rgba(212, 175, 55, 0.18);
+  border-color: #FFD700;
+  color: #FFD700;
+  transform: translateY(-2px);
+}
+
+#lakvenaShareModal .share-product-preview-img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 1px solid #D4AF37;
+}
