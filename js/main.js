@@ -72,27 +72,24 @@
 
 	var carousel = function() {
 		$('.home-slider').owlCarousel({
-	    loop:false,
-	    autoplay: false,
-	    margin:0,
+	    loop: true,
+	    autoplay: true,
+	    autoplayTimeout: 5500,
+	    smartSpeed: 800,
+	    margin: 0,
 	    animateOut: 'fadeOut',
 	    animateIn: 'fadeIn',
-	    nav:false,
-	    touchDrag: false,
-	    mouseDrag: false,
-	    autoplayHoverPause: false,
+	    nav: true,
+	    dots: true,
+	    touchDrag: true,
+	    mouseDrag: true,
+	    autoplayHoverPause: true,
 	    items: 1,
-	    navText : ["<span class='ion-md-arrow-back'></span>","<span class='ion-chevron-right'></span>"],
-	    responsive:{
-	      0:{
-	        items:1
-	      },
-	      600:{
-	        items:1
-	      },
-	      1000:{
-	        items:1
-	      }
+	    navText: ["<span class='ion-ios-arrow-back'></span>", "<span class='ion-ios-arrow-forward'></span>"],
+	    responsive: {
+	      0: { items: 1 },
+	      600: { items: 1 },
+	      1000: { items: 1 }
 	    }
 		});
 	
@@ -401,7 +398,27 @@
 			{ id: 36, title: 'Lotus Kundan & Emerald Cage Bead Drop Earrings', category: 'jewellery', tag: 'earrings kundan lotus emerald cage', badge: 'Trending', img: 'images/product-earrings-lotus-kundan-emerald-cage-drop.jpg', link: 'product-single.html?id=36' },
 			{ id: 37, title: 'Royal Peacock CZ Ruby Crescent Chandbali Earrings', category: 'jewellery', tag: 'jhumka cz peacock ruby chandbali', badge: 'New Arrival', img: 'images/product-chandbali-peacock-cz-ruby-pearl-grand.jpg', link: 'product-single.html?id=37' },
 			{ id: 38, title: 'Circular CZ & Emerald Solitaire Pendant Necklace Set', category: 'jewellery', tag: 'set cz circle emerald solitaire pendant', badge: 'Trending', img: 'images/product-set-cz-solitaire-circle-pendant-necklace.jpg', link: 'product-single.html?id=38' },
-			{ id: 39, title: 'Royal Amethyst CZ Medallion Pendant & Jhumka Set', category: 'jewellery', tag: 'set cz amethyst purple pendant jhumka', badge: 'Exclusive', img: 'images/product-set-cz-amethyst-purple-pendant-jhumka.jpg', link: 'product-single.html?id=39' }
+			{ id: 39, title: 'Royal Amethyst CZ Medallion Pendant & Jhumka Set', category: 'jewellery', tag: 'set cz amethyst purple pendant jhumka', badge: 'Exclusive', img: 'images/product-set-cz-amethyst-purple-pendant-jhumka.jpg', link: 'product-single.html?id=39' },
+			{ id: 93, title: 'Lakvena Antique Temple Gopuram Lakshmi Coral Pink & Gold Necklace & Jhumka Set', category: 'jewellery', tag: 'set temple gopuram lakshmi coral pink gold jhumka peacock', badge: 'Temple Gold', img: 'images/product-set-temple-gopuram-pink-lakshmi.jpg', link: 'product-single.html?id=93' },
+			{ id: 94, title: 'Lakvena Regal Sapphire Blue & Solitaire CZ Bead Chain Necklace', category: 'jewellery', tag: 'necklace sapphire blue solitaire cz bead chain pearl drop', badge: 'New Arrival', img: 'images/product-necklace-sapphire-blue-solitaire-bead.jpg', link: 'product-single.html?id=94' },
+			{ id: 95, title: 'Lakvena Marquise CZ Solitaire Floral Charm Necklace & Stud Set', category: 'jewellery', tag: 'set necklace marquise cz solitaire floral charm stud', badge: 'Trending', img: 'images/product-set-marquise-cz-floral-charm-necklace.jpg', link: 'product-single.html?id=95' },
+			{ id: 96, title: 'Lakvena Antique Divine Lakshmi Shrine Temple Gold Necklace Set', category: 'jewellery', tag: 'set necklace divine lakshmi shrine temple gold antique ruby', badge: 'Temple Gold', img: 'images/product-set-antique-divine-lakshmi-shrine-temple.jpg', link: 'product-single.html?id=96' },
+			{ id: 97, title: 'Lakvena Grand CZ Oval Lakshmi Temple Haram & Stud Set', category: 'jewellery', tag: 'set haram cz oval lakshmi temple gold ruby emerald stud', badge: 'Bestseller', img: 'images/product-set-cz-oval-lakshmi-temple-haram.jpg', link: 'product-single.html?id=97' },
+			{ id: 98, title: 'Lakvena Royal CZ Framed Lakshmi Oval Medallion Necklace & Stud Set', category: 'jewellery', tag: 'set cz framed lakshmi oval medallion ruby emerald stud', badge: 'New Arrival', img: 'images/product-set-cz-framed-lakshmi-oval-medallion.jpg', link: 'product-single.html?id=98' },
+			{ id: 99, title: 'Lakvena Antique Temple Lakshmi Medallion Choker & Stud Set', category: 'jewellery', tag: 'set necklace choker temple lakshmi medallion ruby emerald kundan stud', badge: 'Temple Gold', img: 'images/product-set-temple-lakshmi-medallion-choker.jpg', link: 'product-single.html?id=99' },
+			{ id: 100, title: 'Lakvena Dual Kasu Coin Lakshmi Bridal Haram & Necklace Combo Set', category: 'jewellery', tag: 'set haram dual kasu coin lakshmi bridal combo chandbali ruby emerald', badge: 'Royal Bridal', img: 'images/product-set-dual-kasu-lakshmi-haram-combo.jpg', link: 'product-single.html?id=100' },
+			{ id: 101, title: 'Lakvena Pave CZ Peacock Mandala Pendant & Chandelier Earring Set', category: 'jewellery', tag: 'set cz peacock mandala amethyst purple pendant chandelier', badge: 'Trending', img: 'images/product-set-cz-peacock-mandala-purple-pendant.jpg', link: 'product-single.html?id=101' },
+			{ id: 102, title: 'Lakvena Grand Hasli Collar Temple Lakshmi Ruby Drop Necklace Set', category: 'jewellery', tag: 'set hasli collar temple lakshmi ruby drop chandelier earrings', badge: 'Bestseller', img: 'images/product-set-hasli-collar-temple-lakshmi-ruby-drop.jpg', link: 'product-single.html?id=102' },
+			{ id: 103, title: 'Lakvena Grand Temple Lakshmi Ruby Bead Fringe Choker Necklace & Earring Set', category: 'jewellery', tag: 'set temple lakshmi ruby bead fringe choker jhumka earrings 1 gram gold', badge: 'Temple Gold', img: 'images/product-set-temple-lakshmi-ruby-bead-fringe-choker.jpg', link: 'product-single.html?id=103' },
+			{ id: 104, title: 'Lakvena Antique Temple Lakshmi & Peacock Emerald Bead Drop Haram & Jhumka Set', category: 'jewellery', tag: 'set haram temple lakshmi peacock emerald bead drop jhumka 1 gram gold', badge: 'Royal Bridal', img: 'images/product-set-antique-lakshmi-emerald-bead-drop-haram.jpg', link: 'product-single.html?id=104' },
+			{ id: 105, title: 'Lakvena Solitaire CZ & Ruby Mango Paisley Ganesha Temple Gold Charm Necklace Set', category: 'jewellery', tag: 'set cz solitaire ruby mango paisley ganesha temple charm necklace stud', badge: 'Trending', img: 'images/product-set-cz-ruby-mango-paisley-ganesha.jpg', link: 'product-single.html?id=105' },
+			{ id: 106, title: 'Lakvena Royal 24ct Gold Leaf Lattice Wide Bangle Bracelet with Solitaire CZ Row', category: 'jewellery', tag: 'bangle bracelet leaf lattice solitaire cz wide 24ct gold micro plated', badge: 'New Arrival', img: 'images/product-bangle-leaf-lattice-cz-wide-gold.jpg', link: 'product-single.html?id=106' },
+			{ id: 107, title: 'Lakvena Sleek Honeycomb Mesh Gold Open Cuff Bangle Bracelet', category: 'jewellery', tag: 'bangle bracelet sleek honeycomb mesh open cuff 24ct gold micro plated', badge: 'Bestseller', img: 'images/product-bangle-honeycomb-mesh-open-cuff.jpg', link: 'product-single.html?id=107' },
+			{ id: 108, title: 'Lakvena Round Ruby & Emerald Floral Sunburst Pearl Stud Earrings', category: 'jewellery', tag: 'earrings studs round ruby emerald floral sunburst pearl border 1 gram gold', badge: 'New Arrival', img: 'images/product-studs-ruby-emerald-sunburst-pearl.jpg', link: 'product-single.html?id=108' },
+			{ id: 109, title: 'Lakvena CZ & Ruby Temple Goddess Lakshmi Teardrop Collar Necklace Set', category: 'jewellery', tag: 'set necklace collar cz ruby temple goddess lakshmi teardrop pearl 1 gram gold', badge: 'Royal Bridal', img: 'images/product-set-cz-ruby-lakshmi-teardrop-collar.jpg', link: 'product-single.html?id=109' },
+			{ id: 110, title: 'Lakvena Emerald Cushion CZ Floral Choker & Earring Set', category: 'jewellery', tag: 'set necklace choker emerald cushion cz floral pearl drop tassel 1 gram gold', badge: 'Trending', img: 'images/product-set-emerald-cushion-cz-floral-choker.jpg', link: 'product-single.html?id=110' },
+			{ id: 111, title: 'Lakvena Emerald Band CZ & Ruby Mandala Medallion Necklace Set', category: 'jewellery', tag: 'set necklace collar emerald band cz ruby mandala pendant pearl drop 1 gram gold', badge: 'Bestseller', img: 'images/product-set-emerald-band-cz-ruby-mandala.jpg', link: 'product-single.html?id=111' },
+			{ id: 112, title: 'Lakvena Antique Temple Lakshmi Ruby Emerald Pearl Chandelier Earrings', category: 'jewellery', tag: 'earrings temple lakshmi ruby emerald pearl tassel drop chandelier 1 gram gold', badge: 'Temple Gold', img: 'images/product-earrings-antique-lakshmi-ruby-emerald-pearl.jpg', link: 'product-single.html?id=112' }
 		];
 
 		function renderSearchItems(items) {
